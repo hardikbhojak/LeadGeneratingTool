@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentor Lead Book · KSA Prospects · Dec 2026</title>
+<style>
+:root{
+  --ink:#10121f;--muted:#5d6277;--bg:#f5f3ee;--card:#fff;--line:#e3dfd5;
+  --care:#0e9f8a;--mkt:#e0457b;--lead:#e8a317;--gov:#6b4fd8;
+  --tA:#e5484d;--tB:#f29d1c;--tC:#3b82f6;--tX:#6b7280;
+  --night:#0d1022;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+a{color:#3a3ad0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+/* cover */
+.cover{background:radial-gradient(900px 500px at 90% -10%,#e0457b55,transparent 60%),radial-gradient(800px 500px at -10% 110%,#0e9f8a55,transparent 60%),linear-gradient(135deg,#0d1022,#251646);color:#fff;padding:70px 0 90px;position:relative;overflow:hidden}
+.cover:before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(115deg,#ffffff07 0 2px,transparent 2px 24px)}
+.cover .wrap{position:relative}
+.kick{display:inline-block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;border:1px solid #ffffff55;padding:6px 12px;border-radius:999px}
+.cover h1{font-size:clamp(38px,6vw,72px);line-height:1;margin:20px 0 16px;font-weight:800;letter-spacing:-.02em}
+.cover h1 em{font-style:normal;background:linear-gradient(90deg,#ffd166,#ff6f9a,#7cf3d8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cover p{max-width:760px;font-size:18px;opacity:.88;margin:0}
+.meta{margin-top:22px;font-size:13px;opacity:.7}
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:-46px 0 0;position:relative;z-index:2}
+.kpi{background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 14px 34px -18px #0d102266}
+.kpi b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.02em}
+.kpi span{font-size:12.5px;color:var(--muted)}
+.kpi.a b{color:var(--tA)}.kpi.b b{color:var(--tB)}.kpi.c b{color:var(--tC)}.kpi.x b{color:var(--tX)}
+h2.sec{font-size:30px;margin:56px 0 6px;letter-spacing:-.01em}
+p.sub{color:var(--muted);margin:0 0 22px;max-width:860px}
+/* legend */
+.legend{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.leg{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;border-top:5px solid}
+.leg b{display:block;margin-bottom:4px}
+.leg small{color:var(--muted);font-size:13px}
+.leg.A{border-top-color:var(--tA)}.leg.B{border-top-color:var(--tB)}.leg.C{border-top-color:var(--tC)}.leg.X{border-top-color:var(--tX)}
+.mods{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.m{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;color:#fff;white-space:nowrap}
+.m.care{background:var(--care)}.m.mkt{background:var(--mkt)}.m.lead{background:var(--lead);color:#2b1d00}.m.gov{background:var(--gov)}
+/* industry matrix */
+.matrix{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:12px}
+.ind{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;cursor:pointer;transition:.15s;position:relative;overflow:hidden}
+.ind:hover{transform:translateY(-2px);box-shadow:0 12px 30px -18px #0d102288}
+.ind.on{outline:3px solid var(--ink)}
+.ind .e{font-size:26px}
+.ind h4{margin:6px 0 2px;font-size:15.5px;line-height:1.25}
+.ind .sc{position:absolute;top:14px;right:14px;font-weight:800;font-size:20px}
+.ind .sc small{display:block;font-size:10px;font-weight:600;color:var(--muted);text-align:right;letter-spacing:.08em}
+.ind .bar{height:6px;border-radius:99px;background:#eee9df;margin:10px 0 8px;overflow:hidden}
+.ind .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--care),var(--mkt))}
+.ind .ft{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.ind .cls{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:6px;background:#f1eee6;color:#4b4f63;margin-top:4px}
+/* filters */
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 12px;border-bottom:1px solid var(--line)}
+.frow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.frow+.frow{margin-top:10px}
+input[type=search],select{font:inherit;font-size:14px;padding:9px 12px;border:1px solid #cfc9bb;border-radius:10px;background:#fff}
+input[type=search]{flex:1 1 260px}
+.chip{font:inherit;font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px;border:1px solid #cfc9bb;background:#fff;cursor:pointer}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip.tA.on{background:var(--tA);border-color:var(--tA)}.chip.tB.on{background:var(--tB);border-color:var(--tB)}.chip.tC.on{background:var(--tC);border-color:var(--tC)}.chip.tX.on{background:var(--tX);border-color:var(--tX)}
+.lbl{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-right:2px}
+.btn{font:inherit;font-size:13px;font-weight:700;padding:9px 14px;border-radius:10px;border:0;background:var(--ink);color:#fff;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid #cfc9bb}
+.count{font-size:13px;color:var(--muted);margin-left:auto}
+/* leads */
+.leads{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px;margin:18px 0 10px}
+.lc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;border-left:6px solid;display:flex;flex-direction:column;gap:8px}
+.lc.A{border-left-color:var(--tA)}.lc.B{border-left-color:var(--tB)}.lc.C{border-left-color:var(--tC)}.lc.X{border-left-color:var(--tX);opacity:.8}
+.lc .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.lc h3{margin:0;font-size:17px;line-height:1.25}
+.lc .sub2{font-size:12.5px;color:var(--muted)}
+.tier{font-size:11px;font-weight:800;padding:3px 8px;border-radius:7px;color:#fff;white-space:nowrap}
+.tier.A{background:var(--tA)}.tier.B{background:var(--tB)}.tier.C{background:var(--tC)}.tier.X{background:var(--tX)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.t{font-size:11.5px;padding:2px 8px;border-radius:6px;background:#f1eee6;color:#3e4256;font-weight:600}
+.hook{font-size:14px;background:#fff7e6;border-radius:10px;padding:8px 10px}
+.hook b{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#a0620a;display:block}
+.ct{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:13.5px}
+.ct span{color:var(--muted);font-weight:600}
+.ct .na{color:#9a9eaf;font-style:italic}
+.note{font-size:12.5px;color:var(--muted)}
+.lc .foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:6px;border-top:1px dashed var(--line)}
+.lc .foot a{font-size:12px}
+/* playbooks */
+details.pb{background:#fff;border:1px solid var(--line);border-radius:16px;margin:10px 0;overflow:hidden}
+details.pb summary{list-style:none;cursor:pointer;padding:16px 20px;display:flex;align-items:center;gap:14px;font-weight:700;font-size:17px}
+details.pb summary::-webkit-details-marker{display:none}
+details.pb summary .sc2{margin-left:auto;font-size:13px;color:var(--muted);font-weight:600}
+details.pb[open] summary{border-bottom:1px solid var(--line);background:#fbfaf6}
+.pbb{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.pbb > div{padding:18px 20px}
+.pbb > div+div{border-left:1px dashed var(--line)}
+.pbb h5{margin:0 0 8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.pbb ul{margin:0 0 12px;padding-left:18px}
+.msg{background:var(--night);color:#fff;border-radius:12px;padding:12px 14px;font-size:14px;margin-bottom:10px}
+.msg.ar{direction:rtl;text-align:right;font-size:15px}
+.offer{background:#eef9f6;border-radius:10px;padding:10px 12px;font-size:14px}
+/* plan */
+.plan{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.wk{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.wk b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mkt)}
+.wk h4{margin:4px 0 8px}
+.wk ul{margin:0;padding-left:18px;font-size:14px}
+.warn{background:#fff;border:1px dashed #c9c3b5;border-radius:14px;padding:16px 20px;font-size:14px;color:#3e4256;margin-top:16px}
+.warn li{margin-bottom:6px}
+.src{columns:2;column-gap:32px;font-size:13px}
+.src li{break-inside:avoid;margin-bottom:5px;word-break:break-word}
+footer{margin-top:50px;background:var(--night);color:#cfd3e6;font-size:13px;padding:26px 0}
+.empty{padding:40px;text-align:center;color:var(--muted);background:#fff;border-radius:16px;border:1px dashed var(--line)}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(3,1fr)}.legend,.plan{grid-template-columns:1fr 1fr}.pbb{grid-template-columns:1fr}.pbb>div+div{border-left:0;border-top:1px dashed var(--line)}.src{columns:1}.leads{grid-template-columns:1fr}}
+@media print{.filters,.btn{display:none}.lc,.ind{break-inside:avoid}.cover{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="wrap">
+    <span class="kick">Agentor · agentor.sa · Lead Book v1</span>
+    <h1>From research to <em>real Saudi prospects</em>.</h1>
+    <p>All four Opportunity Radar reports (Runs 1, 3, 4 and 5) merged into one playbook: 15 industries, de-duplicated and re-scored, and each one linked to real Saudi businesses with publicly listed contact channels. Everything is sorted by priority tier, company size, region and the Agentor module to pitch first.</p>
+    <div class="meta">Prepared for Hardik · 12 Dec 2026 (IST) · Public business listings only: company lines, unified 920/800 numbers, official sites and directories. No personal data was collected.</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="kpis" id="kpis"></div>
+
+  <h2 class="sec">How the leads are classified</h2>
+  <p class="sub">Each company gets one <b>priority tier</b> (how soon to approach), one <b>segment</b> (company size and sales-cycle length) and a <b>lead module</b>: the Agentor feature that opens the conversation. Use the filters below to slice the list any way you need.</p>
+  <div class="legend">
+    <div class="leg A"><b>🔥 Tier A: Hot, approach this week</b><small>Mid-market or SMB, a visible pain that matches Agentor, a reachable public line, and a decision-maker close to the owner. Short sales cycle.</small></div>
+    <div class="leg B"><b>🌤 Tier B: Warm, nurture</b><small>Good fit, but no direct line found yet, or a slower buyer. Reach out via LinkedIn or the website form, then follow up.</small></div>
+    <div class="leg C"><b>🏢 Tier C: Strategic enterprise</b><small>Large listed groups. Long procurement and existing vendors. Use them as logo targets once you have 3–5 case studies.</small></div>
+    <div class="leg X"><b>⛔ Do not contact / low fit</b><small>Suspended by a regulator, or already running a competing bot. Kept on the list so nobody wastes time on them.</small></div>
+  </div>
+  <div class="mods">
+    <span class="m care">💬 AI Care &amp; Sales Chat</span>
+    <span class="m mkt">🎨 Content Engine</span>
+    <span class="m lead">🎯 Campaigns, Leads &amp; Sync</span>
+    <span class="m gov">🛡️ Super Admin &amp; Governance</span>
+  </div>
+
+  <h2 class="sec">15 industries, consolidated and ranked</h2>
+  <p class="sub">The score is the average of each industry's scores across the runs where it appeared, on a 0–10 scale. Click a tile to filter the lead list to that industry; click it again to clear. Note that Run 2's report wasn't included, so any industries only it covered are missing here.</p>
+  <div class="matrix" id="matrix"></div>
+
+  <h2 class="sec" id="leadsTop">Prospect list</h2>
+  <p class="sub">Contact details are public business channels taken from the source linked on each card. Verify each number before a campaign, because unified numbers and branch lines change.</p>
+</div>
+
+<div class="filters">
+  <div class="wrap">
+    <div class="frow">
+      <input type="search" id="q" placeholder="Search company, city, pain, note…">
+      <select id="fInd"><option value="">All industries</option></select>
+      <select id="fReg"><option value="">All regions</option></select>
+      <select id="fSort">
+        <option value="tier">Sort: priority tier</option>
+        <option value="score">Sort: industry score</option>
+        <option value="name">Sort: company A–Z</option>
+      </select>
+      <button class="btn" id="csv">⬇ Export filtered CSV</button>
+      <button class="btn ghost" id="reset">Reset</button>
+    </div>
+    <div class="frow">
+      <span class="lbl">Tier</span>
+      <button class="chip tA" data-f="tier" data-v="A">🔥 A Hot</button>
+      <button class="chip tB" data-f="tier" data-v="B">🌤 B Warm</button>
+      <button class="chip tC" data-f="tier" data-v="C">🏢 C Enterprise</button>
+      <button class="chip tX" data-f="tier" data-v="X">⛔ Avoid</button>
+      <span class="lbl" style="margin-left:10px">Size</span>
+      <button class="chip" data-f="seg" data-v="SMB">SMB</button>
+      <button class="chip" data-f="seg" data-v="Mid-market">Mid-market</button>
+      <button class="chip" data-f="seg" data-v="Enterprise">Enterprise</button>
+      <span class="lbl" style="margin-left:10px">Lead module</span>
+      <button class="chip" data-f="mod" data-v="care">💬 Care</button>
+      <button class="chip" data-f="mod" data-v="mkt">🎨 Content</button>
+      <button class="chip" data-f="mod" data-v="lead">🎯 Leads</button>
+      <button class="chip" data-f="mod" data-v="gov">🛡️ Governance</button>
+      <span class="lbl" style="margin-left:10px">Reach</span>
+      <button class="chip" data-f="reach" data-v="phone">📞 Has phone/WhatsApp</button>
+      <span class="count" id="count"></span>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="leads" id="leads"></div>
+
+  <h2 class="sec">Industry playbooks</h2>
+  <p class="sub">What hurts in each industry, according to the four reports, plus a ready-to-send first message in English and Arabic and an entry offer. Personalise the [brackets] before sending.</p>
+  <div id="playbooks"></div>
+
+  <h2 class="sec">4-week outreach plan</h2>
+  <p class="sub">A simple plan to work through the Tier A list without burning numbers or reputation.</p>
+  <div class="plan">
+    <div class="wk"><b>Week 1</b><h4>Pick 3 beachhead verticals</h4><ul><li>Recommended: Umrah operators, salons and spas, real-estate brokerages. They have the highest scores and are WhatsApp-native with short sales cycles.</li><li>Call Tier A unified numbers and ask for the marketing or operations manager.</li><li>Do a mystery-shop test: send each one a WhatsApp or Instagram DM after hours and log their reply time. That's your opening hook.</li></ul></div>
+    <div class="wk"><b>Week 2</b><h4>Personalised first touch</h4><ul><li>Email or LinkedIn message using the playbook opener, with their own mystery-shop result in the first line.</li><li>Offer a free 14-day pilot on one branch or channel.</li><li>Log every touch in your CRM, starting from the CSV export.</li></ul></div>
+    <div class="wk"><b>Week 3</b><h4>Demo and proof</h4><ul><li>Build a 5-minute Arabic/English demo bot trained on their public FAQ (prices, hours, services).</li><li>Show the SLA dashboard and the content calendar with their branding.</li><li>Follow up with Tier B leads via website forms.</li></ul></div>
+    <div class="wk"><b>Week 4</b><h4>Close and case study</h4><ul><li>Convert pilots to paid plans using wallet billing or packages.</li><li>Turn the first two wins into one-page case studies in Arabic and English.</li><li>Use the case studies to open Tier C enterprise conversations.</li></ul></div>
+  </div>
+  <div class="warn"><b>⚠️ Compliance and good practice before outreach</b>
+    <ul>
+      <li><b>Use business lines, not personal ones.</b> This list contains only company numbers, unified 920/800 lines, official emails and directory listings. Don't scrape staff mobiles.</li>
+      <li><b>No cold WhatsApp broadcasts.</b> WhatsApp Business policy requires opt-in for marketing messages, and unsolicited bulk messages can get your number blocked. Open with a call, email or LinkedIn, and use WhatsApp once they've replied.</li>
+      <li><b>Saudi PDPL.</b> Keep a record of where each contact came from (the source column) and honour opt-out requests straight away.</li>
+      <li><b>Regulated sectors.</b> In healthcare, pharmacy and insurance, position the bot as non-clinical and non-advisory. Licensed staff make every clinical or coverage decision.</li>
+      <li><b>Verify before you dial.</b> Some numbers come from directories and branch listings that may be out of date. Cards are labelled with the source so you can re-check.</li>
+    </ul>
+  </div>
+
+  <h2 class="sec">Sources</h2>
+  <p class="sub">Industry pains and scores come from Agentor Opportunity Radar Runs 1, 3, 4 and 5 (12 Dec 2026). Company and contact data comes from the public pages below.</p>
+  <ol class="src" id="srcs"></ol>
+</div>
+
+<footer><div class="wrap">Agentor Lead Book v1 · Built 12 Dec 2026 for Hardik · Contact details are public business listings and should be re-verified before use. Tier, segment and module assignments are planning judgments, not facts about the companies.</div></footer>
+
+<script>
+const IND = {
+  umrah:{n:"Umrah & Hajj operators",e:"🕋",s:9.5,runs:"R3",cls:"Travel & religious tourism",
+    pains:["In Feb 2026 the Ministry of Hajj & Umrah suspended about 1,800 foreign agencies over service quality, so service is now a licensing risk","Extreme peaks (Ramadan, pre-Hajj) overwhelm small teams","The whole journey runs on WhatsApp, in Arabic, English, Urdu, Malay and Bahasa","Flight disruptions trigger sudden waves of “what now?” messages"],
+    mods:["care","lead","gov"],
+    en:"Hi [Name], during Ramadan peak your pilgrims message on WhatsApp at all hours, in five languages. Agentor answers package, visa and itinerary questions in under 2 minutes, 24/7, and gives you an SLA record you can show the Ministry. Could I set up a 14-day pilot on one of your packages?",
+    ar:"مرحباً [الاسم]، في موسم رمضان يتواصل معتمروكم عبر واتساب في كل وقت وبلغات متعددة. أجنتور يرد على أسئلة الباقات والتأشيرات والبرامج خلال أقل من دقيقتين على مدار الساعة، ويوفّر لكم سجلاً لمستوى الخدمة يمكن عرضه على الوزارة. هل نبدأ تجربة مجانية لمدة 14 يوماً على إحدى باقاتكم؟",
+    offer:"Free 14-day pilot on one Nusuk package, with a WhatsApp bot plus a multilingual FAQ knowledge base"},
+  salon:{n:"Salons, spas & medspas",e:"💇",s:9.2,runs:"R5",cls:"Beauty & wellness",
+    pains:["About 30% of calls to salons and spas go unanswered","71% of regulars skipped a booking because it was hard to reach someone","Most regulars call after hours","Instagram brings attention but the DM-to-booking path breaks"],
+    mods:["care","mkt","lead"],
+    en:"Hi [Name], I messaged [Salon] on Instagram at 11pm last night to book, and nobody replied until [time]. Agentor answers DMs and WhatsApp in Arabic or English, books the slot and sends reminders, so no chair stays empty. Want me to show you a 5-minute demo using your own service menu?",
+    ar:"مرحباً [الاسم]، راسلت [اسم الصالون] عبر إنستغرام الساعة 11 مساءً لحجز موعد ولم يصلني رد حتى [الوقت]. أجنتور يرد على الرسائل وواتساب بالعربية والإنجليزية، ويحجز الموعد ويرسل التذكيرات تلقائياً. هل أعرض عليكم نموذجاً تجريبياً مدته 5 دقائق بقائمة خدماتكم؟",
+    offer:"Free setup with your service menu plus the first month of Reels and carousels from the Content Engine"},
+  realestate:{n:"Real estate brokerages & developers",e:"🏠",s:9.2,runs:"R1",cls:"Real estate",
+    pains:["Only 33% of callers reach an agent, and 73% get no follow-up within 24 hours","44% of inquiries arrive after hours","Leads contacted within 5 minutes convert about 4× better","Expensive portal and ad leads go cold"],
+    mods:["care","lead","gov"],
+    en:"Hi [Name], most buyers sign with the first broker who replies. Agentor replies on WhatsApp and Instagram in under a minute, in Arabic or English, qualifies budget and district, and books the viewing before your agent wakes up. Can I run it on one project's ad leads for 2 weeks?",
+    ar:"مرحباً [الاسم]، أغلب المشترين يتعاملون مع أول وسيط يرد عليهم. أجنتور يرد عبر واتساب وإنستغرام خلال أقل من دقيقة بالعربية والإنجليزية، ويؤهل العميل حسب الميزانية والحي، ويحجز موعد المعاينة تلقائياً. هل نجربه على عملاء أحد مشاريعكم لمدة أسبوعين؟",
+    offer:"A 2-week pilot on one project's paid leads, with a report comparing response time and viewings booked before and after"},
+  carrental:{n:"Car rental & leasing",e:"🚙",s:8.9,runs:"R5",cls:"Mobility",
+    pains:["Hard-to-reach support, with unanswered calls and emails","Deposit and billing disputes drag on for weeks (public Trustpilot complaints)","Pickup changes don't reach the branch","About 71% of KSA bookings are online, so response speed decides the sale"],
+    mods:["care","lead","gov"],
+    en:"Hi [Name], renters ask the same things before pickup and worry about the same things after return: deposit, damage, documents. Agentor answers on WhatsApp in seconds, in Arabic and English, and routes disputes to billing with an SLA timer before they turn into 1-star reviews. Worth a 15-minute call?",
+    ar:"مرحباً [الاسم]، عملاء التأجير يسألون نفس الأسئلة قبل الاستلام ويقلقون من نفس الأمور بعد التسليم: التأمين والأضرار والمستندات. أجنتور يرد عبر واتساب خلال ثوانٍ ويحوّل النزاعات لقسم الفوترة مع مؤقت لمستوى الخدمة قبل أن تتحول إلى تقييمات سلبية. هل يناسبكم اتصال لمدة 15 دقيقة؟",
+    offer:"A pilot on one airport counter, with a deposit and damage FAQ bot plus dispute routing"},
+  schools:{n:"Private & international K-12 schools",e:"🏫",s:8.6,runs:"R3, R4",cls:"Education",
+    pains:["44% of enquiries sent to institutions got no response (UPCEA)","Parents expect digital, bilingual answers on fees, curriculum and transport","The MOE's Madares platform makes it easier for parents to compare and switch schools","40% of schools have no follow-up cadence"],
+    mods:["care","lead","mkt"],
+    en:"Hi [Name], during admissions season parents message about fees, curriculum and transport at night and on weekends. Agentor answers them in Arabic or English, books campus tours and follows each enquiry through to enrolment. Could we pilot it on your [grade] admissions this term?",
+    ar:"مرحباً [الاسم]، في موسم القبول يتواصل أولياء الأمور ليلاً وفي العطل للسؤال عن الرسوم والمناهج والنقل. أجنتور يرد عليهم بالعربية والإنجليزية، ويحجز الجولات المدرسية، ويتابع كل استفسار حتى التسجيل. هل نجربه على قبول [المرحلة] هذا الفصل؟",
+    offer:"Admissions bot plus a nurture sequence that runs until the re-enrolment deadline, with per-campus dashboards"},
+  dental:{n:"Dental & aesthetic clinic chains",e:"🦷",s:8.8,runs:"R1",cls:"Healthcare (non-clinical)",
+    pains:["Practices miss 20–38% of calls, and up to 68% at lunch","86% of prospects who can't get through call another practice","Chains can't see where demand is lost per branch","Aesthetics needs a steady flow of content"],
+    mods:["care","gov","mkt"],
+    en:"Hi [Name], your front desk is busy with patients, so roughly a third of calls and messages go unanswered. Agentor answers pricing, insurance and booking questions on WhatsApp in Arabic at 2 a.m., and hands anything clinical to your team. Could we pilot it on one branch?",
+    ar:"مرحباً [الاسم]، موظفو الاستقبال منشغلون بالمرضى، فيضيع نحو ثلث المكالمات والرسائل. أجنتور يرد على أسئلة الأسعار والتأمين والحجز عبر واتساب حتى الساعة 2 فجراً، ويحوّل أي سؤال طبي لفريقكم. هل نجربه في أحد فروعكم؟",
+    offer:"A one-branch pilot with non-clinical FAQs, booking, reminders and a per-branch missed-demand report"},
+  automotive:{n:"Car dealerships & after-sales",e:"🚗",s:8.4,runs:"R1, R3, R4",cls:"Automotive",
+    pains:["Average first response to internet leads is 9 hours (2026 mystery shop)","20–40% of service calls are missed, up to 1 in 3 at rush hour","Disconnected CRM, chat and inventory lose conversations","Only 46% of missed calls get a follow-up"],
+    mods:["care","lead","gov"],
+    en:"Hi [Name], your service drive is full at 9 a.m., and that's when customers message to book. Agentor books service slots, answers “is my car ready?” and replies to every web and social lead in under a minute, in Arabic and English, with an SLA timer per showroom. Can I show you a demo on one brand?",
+    ar:"مرحباً [الاسم]، مركز الصيانة مزدحم الساعة 9 صباحاً، وهذا وقت تواصل العملاء للحجز. أجنتور يحجز مواعيد الصيانة، ويرد على سؤال «هل سيارتي جاهزة؟»، ويتعامل مع كل عميل محتمل خلال أقل من دقيقة بالعربية والإنجليزية. هل أعرض عليكم نموذجاً على إحدى العلامات؟",
+    offer:"A service-booking WhatsApp bot for one showroom, plus instant replies to digital leads"},
+  lastmile:{n:"Last-mile delivery & couriers",e:"📦",s:8.4,runs:"R1",cls:"Logistics",
+    pains:["“Where is my order?” makes up 18–30% of support tickets","Each contact costs $3–8","41% of consumers blame the brand, not the carrier","The TGA publishes escalated-complaint rates per carrier, so service is publicly ranked"],
+    mods:["care","gov","lead"],
+    en:"Hi [Name], the TGA now publishes escalated complaints per carrier. Agentor answers tracking, reschedule and address-fix questions on WhatsApp in Arabic and English, and can be white-labelled for every merchant you deliver for, with token-cost tracking per merchant. Open to a pilot on one hub?",
+    ar:"مرحباً [الاسم]، الهيئة العامة للنقل تنشر الآن عدد الشكاوى المصعّدة لكل شركة. أجنتور يرد على أسئلة التتبع وإعادة الجدولة وتعديل العنوان عبر واتساب، ويمكن تقديمه باسم كل متجر تخدمونه مع تتبع التكلفة لكل عميل. هل نبدأ تجربة في أحد مراكزكم؟",
+    offer:"A WISMO deflection pilot on one hub, plus a white-label demo for your merchants"},
+  hotels:{n:"Hotels & serviced apartments",e:"🏨",s:8.4,runs:"R5",cls:"Hospitality",
+    pains:["Staffing shortages persist despite pay rises","Guest messaging has outpaced operations","Reviews get a reply in 3.7 days on average, after the chance to recover the guest has passed","AI use is fragmented and only 14% measure its ROI"],
+    mods:["care","gov","lead"],
+    en:"Hi [Name], recover the guest in the lobby, not in the review. Agentor turns every WhatsApp message (towels, late checkout, airport pickup) into a routed task with an SLA timer, in Arabic and English, and tracks usage and cost per property. Could we pilot it at one property?",
+    ar:"مرحباً [الاسم]، حلّ مشكلة النزيل وهو في الفندق أفضل من قراءتها في التقييم. أجنتور يحوّل كل رسالة واتساب (مناشف، تأخير المغادرة، توصيل المطار) إلى مهمة موجهة مع مؤقت لمستوى الخدمة، بالعربية والإنجليزية. هل نجربه في أحد فنادقكم؟",
+    offer:"A one-property concierge pilot, with a pre-arrival and post-stay review-request campaign"},
+  homeservices:{n:"Home services (AC, plumbing, maintenance)",e:"🔧",s:8.3,runs:"R3, R4",cls:"Home services",
+    pains:["27% of calls go unanswered, at about $1,200 per missed job","Up to 62% are missed after hours","40–60% of enquiries arrive after hours","Gulf summer AC demand spikes"],
+    mods:["care","lead","mkt"],
+    en:"Hi [Name], when an AC dies at 11 p.m. in August, the technician who replies first gets the job. Agentor takes the WhatsApp request, collects photos and location, quotes the call-out fee and books the slot, in Arabic or English. Want to try it before summer?",
+    ar:"مرحباً [الاسم]، عندما يتعطل المكيف الساعة 11 مساءً في أغسطس، الفني الذي يرد أولاً يفوز بالعمل. أجنتور يستقبل الطلب عبر واتساب، ويجمع الصور والموقع، ويحدد رسوم الزيارة، ويحجز الموعد تلقائياً. هل نجربه قبل الصيف؟",
+    offer:"A 24/7 WhatsApp dispatcher plus a pre-summer maintenance-contract campaign"},
+  propmgmt:{n:"Property management & compounds",e:"🏢",s:8.2,runs:"R4",cls:"Real estate",
+    pains:["Owners judge managers first on communication speed (43%)","Renters want fast maintenance replies","Dissatisfaction comes from lack of updates more than lack of work","Sub-3-hour first response is now expected"],
+    mods:["care","gov","lead"],
+    en:"Hi [Name], tenants report a leak on WhatsApp with a photo, and Agentor logs it, routes it to the right building team, sends progress updates and shows owners the response times they're judging you on. Could we pilot it on one building or compound?",
+    ar:"مرحباً [الاسم]، يرسل المستأجر بلاغ تسرّب عبر واتساب مع صورة، فيسجله أجنتور ويحوّله للفريق المختص ويرسل تحديثات الحالة، ويعرض للملاك أوقات الاستجابة التي يقيّمونكم بها. هل نجربه في أحد مبانيكم أو مجمعاتكم؟",
+    offer:"Maintenance-ticket bot plus an SLA dashboard for owner reporting on one compound"},
+  insurance:{n:"Insurance brokers & agencies",e:"🛡️",s:7.9,runs:"R5",cls:"Financial services (regulated)",
+    pains:["54% of customers have switched carriers over poor service rather than price","About 82% of employers would drop a broker for slow response","Clients want proactive claim updates","Renewal follow-up is manual"],
+    mods:["care","lead","gov"],
+    en:"Hi [Name], half of clients leave over silence, not price. Agentor sends renewal reminders and claim-status updates on WhatsApp in Arabic or English, and captures quote requests from web and social. Your licensed advisors keep every coverage decision. Worth 15 minutes?",
+    ar:"مرحباً [الاسم]، نصف العملاء يغادرون بسبب غياب التواصل لا بسبب السعر. أجنتور يرسل تذكيرات التجديد وتحديثات المطالبات عبر واتساب، ويستقبل طلبات عروض الأسعار، بينما تبقى قرارات التغطية لمستشاريكم المرخصين. هل يناسبكم اتصال لمدة 15 دقيقة؟",
+    offer:"A renewal-reminder and quote-capture pilot for one line (motor or medical SME)"},
+  pharmacy:{n:"Retail pharmacies",e:"💊",s:7.4,runs:"R5",cls:"Healthcare retail (regulated)",
+    pains:["Long lines, and phones that go unanswered","Pharmacists are pulled into admin","Branch hours are inaccurate on Google (Ramadan, 24-hour branches)","Refill reminders are manual"],
+    mods:["care","lead","gov"],
+    en:"Hi [Name], let pharmacists be pharmacists. Agentor handles “is my refill ready?”, “are you open?” and product availability on WhatsApp, keeps every branch's Google hours accurate, and passes every clinical question to a pharmacist. Could we pilot it in one city?",
+    ar:"مرحباً [الاسم]، دعوا الصيادلة يركزون على عملهم. أجنتور يرد عبر واتساب على أسئلة جاهزية الوصفات وأوقات العمل وتوفر المنتجات، ويحدّث أوقات الفروع في خرائط جوجل، ويحوّل أي سؤال طبي للصيدلي مباشرة. هل نجربه في إحدى المدن؟",
+    offer:"A non-clinical FAQ bot plus Google Business Profile sync for one city's branches"},
+  vets:{n:"Veterinary clinics & pet care",e:"🐾",s:7.3,runs:"R3, R4",cls:"Pet care",
+    pains:["25–30% of calls go unanswered","A new client waits under 10 minutes before moving on","Front-desk turnover is high","Reminders cut no-shows by about 30%"],
+    mods:["care","mkt","lead"],
+    en:"Hi [Name], your vets are with patients, and Agentor handles the owners: bookings, vaccine reminders and grooming FAQs on WhatsApp and Instagram, 24/7, in Arabic and English, with urgent cases passed straight to your staff. Want a quick demo?",
+    ar:"مرحباً [الاسم]، أطباؤكم مشغولون مع الحيوانات، وأجنتور يتولى أصحابها: الحجوزات وتذكيرات التطعيم وأسئلة العناية عبر واتساب وإنستغرام على مدار الساعة، مع تحويل الحالات الطارئة لفريقكم مباشرة. هل أعرض عليكم نموذجاً سريعاً؟",
+    offer:"A booking and vaccination-reminder bot plus pet-content Reels for one month"},
+  gyms:{n:"Gyms & fitness clubs",e:"🏋️",s:7.2,runs:"R1",cls:"Fitness",
+    pains:["53% of members stop attending without cancelling (silent churn)","Average retention is 66%","Cancellations peak in month 2 and around the first anniversary","Communication with members is inconsistent"],
+    mods:["lead","care","mkt"],
+    en:"Hi [Name], a WhatsApp nudge in week 6 beats a cancellation form in month 3. Agentor sends automated check-ins at the two high-risk windows (month 2 and month 12), handles class, freeze and PT questions 24/7, and captures trial leads from Instagram. Could we pilot it at one club?",
+    ar:"مرحباً [الاسم]، رسالة واتساب في الأسبوع السادس أفضل من طلب إلغاء في الشهر الثالث. أجنتور يرسل متابعات تلقائية في أكثر فترتين خطراً لإلغاء الاشتراك، ويرد على أسئلة الحصص والتجميد والتدريب الشخصي على مدار الساعة. هل نجربه في أحد أنديتكم؟",
+    offer:"A one-club retention pilot with month-2 and month-12 win-back flows plus a trial-lead bot"}
+};
+
+// tier: A hot, B warm, C enterprise, X avoid. seg: SMB / Mid-market / Enterprise. mods: first = lead module
+const L = [
+// UMRAH
+{i:"umrah",c:"Lean Umrah Services",city:"Makkah",reg:"Makkah",seg:"SMB",t:"A",sz:"MoHU licence no. 1136; packages on Nusuk",ph:"+966 55 292 9328",wa:"+966 55 603 5626",em:"",web:"lean-contracting.com",so:"facebook.com/lcusksa",hook:"Its Nusuk listing promises WhatsApp replies “within 24 hours”. Agentor can bring that down to 2 minutes.",m:["care","lead"],src:"https://umrah.nusuk.sa/sp/profile/bcac0000-56b2-0050-2094-08ddd7e37f14"},
+{i:"umrah",c:"Dar Al Taqwa Company",city:"Makkah",reg:"Makkah",seg:"Mid-market",t:"A",sz:"Multiple Nusuk packages (SAR 2.6k–7.3k)",ph:"+966 12 533 8676",wa:"",em:"",web:"",so:"",hook:"Its listed service hours are 9 AM–9 PM on working days only, which leaves pilgrims' evening and weekend messages unanswered.",m:["care","lead"],src:"https://umrah.nusuk.sa/available-packages/986e0000-a6c6-56b2-186d-08de0e564c93"},
+{i:"umrah",c:"Alfayzeen Aloula for Umrah Services",city:"Makkah",reg:"Makkah",seg:"SMB",t:"A",sz:"Premium Nusuk packages, Arabic and English guides",ph:"+966 56 022 1818",wa:"",em:"",web:"",so:"",hook:"Sells bilingual guide add-ons, so a bilingual bot is a natural upsell to its service.",m:["care","mkt"],src:"https://umrah.nusuk.sa/available-packages/dc620000-56b2-0050-c2bc-08ddf06a0e04"},
+{i:"umrah",c:"Qafilat Altawhid",city:"Makkah",reg:"Makkah",seg:"SMB",t:"A",sz:"Luxury Nusuk packages with VIP transfers",ph:"+966 53 860 5268",wa:"",em:"",web:"",so:"",hook:"A luxury positioning needs instant, concierge-style replies.",m:["care","lead"],src:"https://umrah.nusuk.sa/available-packages/68ea0000-56b2-0050-9b66-08dddf8233f2"},
+{i:"umrah",c:"Nasek Company for Umrah Services",city:"Makkah / Madinah",reg:"Makkah",seg:"Mid-market",t:"B",sz:"HQs in Makkah and Madinah; serves pilgrims worldwide",ph:"",wa:"",em:"",web:"",so:"Nusuk profile",hook:"A global, multilingual pilgrim base, exactly the peak-season FAQ load Agentor absorbs.",m:["care","gov"],src:"https://umrah.nusuk.sa/sp/profile/9cbe0000-56b2-0050-b4fc-08ddd96b2640"},
+{i:"umrah",c:"Rawaf Mina Company for Pilgrimage Services",city:"Makkah",reg:"Makkah",seg:"Mid-market",t:"B",sz:"Hajj services provider",ph:"",wa:"Listed on Nusuk",em:"",web:"",so:"instagram.com/rawafmina · x.com/rawafmina",hook:"Active on Instagram and X, which suits the Content Engine for Hajj-prep guides.",m:["mkt","care"],src:"https://hajj.nusuk.sa/sp/profile/f87d0000-56b2-0050-0309-08dc219e20bd"},
+{i:"umrah",c:"Rehab Makkah for Pilgrims Services",city:"Makkah",reg:"Makkah",seg:"SMB",t:"B",sz:"Operational solutions for groups",ph:"",wa:"",em:"",web:"",so:"Nusuk profile",hook:"Its focus on governance and disciplined execution fits Agentor's SLA dashboards.",m:["gov","care"],src:"https://umrah.nusuk.sa/sp/profile/d0010000-76d7-56b2-ad61-08de72740487"},
+{i:"umrah",c:"SAUDIA Hajj and Umrah",city:"Jeddah",reg:"Makkah",seg:"Enterprise",t:"C",sz:"Airline-backed operator; luxury packages",ph:"",wa:"",em:"",web:"",so:"Nusuk listings",hook:"A logo target once you have Umrah case studies.",m:["gov","care"],src:"https://umrah.nusuk.sa/available-packages/b81a0000-56b2-0050-cb7a-08dd45c33bee"},
+// SALONS
+{i:"salon",c:"FOUR SPA",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"A",sz:"Premium spa, Riyadh",ph:"+966 11 201 4444",wa:"+966 50 165 4444",em:"info@four.com.sa",web:"four.com.sa",so:"",hook:"A premium spa where after-hours DMs mean lost bookings. Use the mystery-shop test.",m:["care","mkt"],src:"https://www.eyeofriyadh.com/directory/details/3176_four-spa"},
+{i:"salon",c:"Treat Salon",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"A",sz:"Salon, Riyadh",ph:"011 263 2641",wa:"",em:"salon@treat.inc",web:"",so:"",hook:"Booking by phone only. Move it to Instagram/WhatsApp booking with reminders.",m:["care","lead"],src:"https://www.eyeofriyadh.com/directory/details/13352_treat-salon"},
+{i:"salon",c:"Hot Stone Spa (men's & women's)",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"A",sz:"Separate men's and women's branches, Takhassusi",ph:"",wa:"",em:"",web:"",so:"Listed on Fresha",hook:"Two branches with separate audiences: run them as departments under Governance, with one bot per branch.",m:["care","gov"],src:"https://www.fresha.com/lp/en/bt/aesthetics/in/sa-riyadh/النخيل"},
+{i:"salon",c:"Base and Boon (nail chain)",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"A",sz:"Branches at Al Aqiq Plaza, Diriyah and Al Safarat; founded 2020",ph:"",wa:"",em:"",web:"",so:"Instagram-led brand",hook:"A young, Instagram-native multi-branch brand with heavy content needs.",m:["mkt","care"],src:"https://awsprod.listmag.com/en/see-do/spa-wellness/top-beauty-salons-in-riyadh"},
+{i:"salon",c:"Sheba Center",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"Women's salon, spa and gym",ph:"+966 11 219 0510 / 0530",wa:"+966 50 031 7596",em:"shebabeauty.ksa@gmail.com",web:"",so:"",hook:"Three services under one roof, so cross-sell campaigns from one audience list.",m:["lead","care"],src:"https://www.eyeofriyadh.com/directory/details/6319_sheba-center"},
+{i:"salon",c:"Kaya Skin Clinic",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"B",sz:"Skin and hair clinic chain",ph:"920031633",wa:"",em:"",web:"",so:"",hook:"Medspa-style consultations: the bot books them and hands clinical questions to staff.",m:["care","lead"],src:"https://www.fresha.com/lp/nl/tt/gezichtsbehandelingen/sa-riyad/الرياض"},
+{i:"salon",c:"Luthan Hotel & Spa",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"B",sz:"Women-only hotel and spa",ph:"",wa:"",em:"",web:"",so:"Listed on Fresha",hook:"A hotel-spa hybrid: concierge plus spa booking in one bot.",m:["care","mkt"],src:"https://www.fresha.com/lp/nl/tt/spa-arrangementen/sa-riyad/الرياض"},
+// REAL ESTATE
+{i:"realestate",c:"Shaml Real Estate Company",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"A",sz:"Brokerage, property management, auctions, valuation",ph:"+966 50 116 7517",wa:"+966 50 116 7517",em:"info@shamlco.com",web:"shamlco.com",so:"",hook:"Four business lines, so departments under Governance. Also a cross-sell for property management.",m:["care","gov","lead"],src:"https://www.bayut.sa/blog/en/market-trends/shaml-real-estate-2"},
+{i:"realestate",c:"Alwsata Real Estate",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"A",sz:"Brokerage",ph:"920009423",wa:"",em:"",web:"alwsata.com.sa",so:"",hook:"Has a unified number but no visible instant chat. Offer a WhatsApp layer.",m:["care","lead"],src:"https://www.eyeofriyadh.com/directory/details/13901_alwsata-real-estate"},
+{i:"realestate",c:"Nukhbah Real Estate Co.",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"A",sz:"Brokerage",ph:"+966 11 520 0110 · 920009158",wa:"",em:"info@nukhbah.com.sa",web:"nukhbah.com.sa",so:"",hook:"Speed-to-lead: a 2-week paid-lead pilot.",m:["care","lead"],src:"https://www.eyeofriyadh.com/directory/details/13905_nukhbah-real-estate-co"},
+{i:"realestate",c:"Kanaf Real Estate",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"Brokerage",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"Contact through the directory form, then a LinkedIn follow-up.",m:["care","lead"],src:"https://www.eyeofriyadh.com/directory/details/13903_kanaf-real-estate"},
+{i:"realestate",c:"Zaben Real Estate",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"Brokerage",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"Same approach as Kanaf.",m:["care","lead"],src:"https://www.eyeofriyadh.com/directory/category/239_real-estate-brokerage-companies"},
+{i:"realestate",c:"ROSHN Real Estate",city:"Riyadh (KAFD)",reg:"Riyadh",seg:"Enterprise",t:"C",sz:"PIF-backed giga-developer",ph:"",wa:"",em:"",web:"roshn.sa",so:"",hook:"A long procurement cycle. Approach after brokerage case studies.",m:["gov","mkt"],src:"https://www.roshn.sa/en/contact-us"},
+{i:"realestate",c:"Raghdan Real Estate",city:"KSA",reg:"National",seg:"Mid-market",t:"X",sz:"Property platform",ph:"",wa:"",em:"",web:"raghdan.sa",so:"",hook:"Already runs its own 24/7 WhatsApp bot, so low fit. Treat as competitor intel, or offer only the Content Engine.",m:["mkt"],src:"https://raghdan.sa/en/help/whatsapp-bot/whatsapp-bot-intro"},
+// CAR RENTAL
+{i:"carrental",c:"Key Car Rental",city:"Riyadh",reg:"National",seg:"Mid-market",t:"A",sz:"Homegrown national operator",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"A mid-size local fleet, the most realistic target according to Run 5.",m:["care","lead"],src:"https://www.expatfocus.com/saudi-arabia/guide/saudi-arabia-car-rental"},
+{i:"carrental",c:"Hanco Automotive",city:"Riyadh",reg:"National",seg:"Mid-market",t:"A",sz:"Named a key domestic player by Mordor",ph:"",wa:"",em:"",web:"",so:"",hook:"Rental plus leasing, so both care and corporate-lead flows apply.",m:["care","lead"],src:"https://www.mordorintelligence.com/industry-reports/saudi-arabia-car-rental-and-leasing-market/companies"},
+{i:"carrental",c:"Theeb Rent a Car",city:"Riyadh (HQ Olaya)",reg:"National",seg:"Enterprise",t:"B",sz:"Listed on Tadawul (4261); 24k+ fleet",ph:"",wa:"",em:"",web:"theebonline.com",so:"",hook:"Public Trustpilot complaints about deposit holds and unreachable staff: the exact dispute-routing pitch.",m:["care","gov"],src:"https://www.trustpilot.com/review/www.theebonline.com"},
+{i:"carrental",c:"Lumi Car Rental (Seera)",city:"National",reg:"National",seg:"Enterprise",t:"B",sz:"34k fleet, 41 branches",ph:"+966 9200 28428",wa:"",em:"",web:"lumirental.com",so:"",hook:"Digital-first, but App Store reviews mention damage-charge disputes at airports.",m:["care","gov"],src:"https://lumirental.com/en/car-rental/cities/branches/khamis-mushait"},
+{i:"carrental",c:"Yelo (formerly Al Wefaq)",city:"National",reg:"National",seg:"Enterprise",t:"B",sz:"Large branch network",ph:"",wa:"",em:"",web:"iyelo.com",so:"",hook:"Value segment with high query volume, so FAQ deflection pays off.",m:["care","lead"],src:"https://www.sdfi.co.kr/news/top-rated-saudi-arabia-car-rental-agencies.html"},
+{i:"carrental",c:"Budget Saudi (Unitrans)",city:"National",reg:"National",seg:"Enterprise",t:"C",sz:"54k cars, 120+ offices, listed",ph:"920011501",wa:"",em:"",web:"budgetsaudi.com",so:"",hook:"An enterprise logo target.",m:["gov","care"],src:"https://kkia.sa/en/Parking-And-Transport/Rent-a-Car/Budget-Saudi"},
+// SCHOOLS
+{i:"schools",c:"Al Rowad International Schools",city:"Riyadh (An-Nuzhah)",reg:"Riyadh",seg:"Mid-market",t:"A",sz:"Single campus; since 1999; Canadian, British and American tracks",ph:"",wa:"+966 50 519 9115",em:"",web:"ais.sch.sa",so:"",hook:"Already uses WhatsApp and a tour-booking form, so automating it is an easy upgrade.",m:["care","lead"],src:"https://ais.sch.sa/admission-form/"},
+{i:"schools",c:"Kingdom Schools",city:"Riyadh (Ar Rabi)",reg:"Riyadh",seg:"Mid-market",t:"A",sz:"Several schools; 4,000+ students",ph:"",wa:"",em:"",web:"",so:"Edarabia listing",hook:"Multiple schools, so the Governance and per-campus pipeline pitch.",m:["lead","gov","care"],src:"https://gludo.org/en/business-directory/2952-kingdom-international-schools"},
+{i:"schools",c:"Manarat Al Riyadh Schools",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"B",sz:"Established school group",ph:"",wa:"",em:"",web:"",so:"Edarabia listing",hook:"Two registration routes (online and in person) to unify.",m:["care","lead"],src:"https://www.edarabia.com/?p=365035"},
+{i:"schools",c:"SEK International School Riyadh",city:"Riyadh (Ar Rabi)",reg:"Riyadh",seg:"Mid-market",t:"B",sz:"Opened 2021, so still filling seats",ph:"",wa:"",em:"",web:"",so:"Edarabia listing",hook:"A newer school still filling capacity is hungry for enquiries.",m:["lead","mkt"],src:"https://www.edarabia.com/schools/riyadh/"},
+{i:"schools",c:"Qimam El-Hayat International Schools",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"B",sz:"Founded 2005",ph:"",wa:"",em:"",web:"",so:"Edarabia listing",hook:"Arabic-curriculum families need Arabic-first answers.",m:["care","lead"],src:"https://www.edarabia.com/schools/riyadh/"},
+// DENTAL
+{i:"dental",c:"Al Farabi Dental Clinics",city:"Riyadh HQ (Al-Aziziyah)",reg:"National",seg:"Mid-market",t:"A",sz:"20+ branches in Riyadh, Dammam and Madinah; since 1990",ph:"+966 11 202 7500",wa:"",em:"",web:"",so:"",hook:"A multi-branch chain whose Google rating varies by branch, so per-branch visibility plus booking bot.",m:["care","gov"],src:"https://www.zavis.ai/ar/sa/directory/medina/dental/al-farabi-dental-clinic"},
+{i:"dental",c:"Almohaideb (Al-Muhaidib) Dental Clinics",city:"Riyadh",reg:"National",seg:"Enterprise",t:"B",sz:"About 50 clinics (2017 figure), Riyadh, Jeddah and Makkah",ph:"",wa:"",em:"",web:"",so:"Doctify listing",hook:"A large orthodontics and “Hollywood smile” demand, so content plus booking.",m:["care","mkt","gov"],src:"https://www.pressreader.com/saudi-arabia/arab-news/20170513/281835758623428"},
+{i:"dental",c:"Dima Dental Centers",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"A",sz:"Dental complex, 9 specialists",ph:"",wa:"",em:"",web:"",so:"Doctify / Eye of Riyadh",hook:"A specialist complex: route enquiries to the right specialist.",m:["care","lead"],src:"https://www.doctify.com/en-sa/practice/dima-dental-clinics-complex"},
+{i:"dental",c:"Samaya Clinics",city:"Jeddah",reg:"Makkah",seg:"SMB",t:"A",sz:"3 locations in Jeddah",ph:"",wa:"",em:"",web:"",so:"WhatClinic listing",hook:"A small chain where Governance per location is still affordable.",m:["care","gov"],src:"https://www.whatclinic.com/dentists/saudi-arabia?page=3"},
+{i:"dental",c:"Loran Dental Clinic",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"Single clinic, strong reviews",ph:"",wa:"",em:"",web:"",so:"WhatClinic listing",hook:"Already high-rated, so protect reviews with fast replies.",m:["care","lead"],src:"https://www.whatclinic.com/dentists/saudi-arabia/riyadh/loran-dental-clinic"},
+{i:"dental",c:"Maleen Dental Clinic",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"Since 2006",ph:"",wa:"",em:"",web:"",so:"WhatClinic listing",hook:"A legacy clinic, so a digital-booking upgrade.",m:["care","mkt"],src:"https://whatclinic.com/dentists/saudi-arabia/dentures"},
+// AUTOMOTIVE
+{i:"automotive",c:"Aljomaih Automotive Co.",city:"Dammam",reg:"Eastern",seg:"Enterprise",t:"A",sz:"GM / Chevrolet / GMC dealer plus ACDelco centres",ph:"800 752 5252 (toll-free)",wa:"",em:"",web:"aljomaihauto.com",so:"",hook:"Google rating 3.5 from 485 reviews: service-experience pain.",m:["care","lead","gov"],src:"https://www.cbinsights.com/company/aljomaih-automotive-company"},
+{i:"automotive",c:"Wallan Motors (Hyundai Central, Geely)",city:"Riyadh",reg:"Riyadh",seg:"Enterprise",t:"A",sz:"Many showrooms in Riyadh, Qassim and Hail",ph:"011 231 5456 (Elektiar)",wa:"",em:"",web:"",so:"",hook:"Many branch landlines (one line per showroom), so the unified WhatsApp inbox pitch.",m:["care","gov"],src:"https://www.drivearabia.com/dealers/hyundai/hyundai-dealer-showrooms/"},
+{i:"automotive",c:"SAMACO Automotive",city:"Jeddah / Al Khobar",reg:"National",seg:"Mid-market",t:"A",sz:"Škoda launched Nov 2025; Riyadh flagship due 2026",ph:"",wa:"",em:"",web:"",so:"",hook:"Launching a new brand and showroom, which needs leads plus launch content.",m:["mkt","lead","care"],src:"https://www.yallamotor.com/news/car-dealers-saudi-arabia-2026-who-sells-which-brand-55929"},
+{i:"automotive",c:"Almajdouie Motors",city:"Dammam / Khobar",reg:"Eastern",seg:"Enterprise",t:"B",sz:"Hyundai Eastern Province; Changan, 31 showrooms",ph:"920015599",wa:"",em:"",web:"almajdouie.com",so:"",hook:"Already uses a Genesys contact centre, so pitch Agentor as the AI and WhatsApp layer, not a replacement.",m:["care","mkt"],src:"https://www.genesys.com/en-gb/customer-stories/almajdouie-motors"},
+{i:"automotive",c:"Alissa Automotive Co.",city:"Riyadh",reg:"National",seg:"Mid-market",t:"B",sz:"60 years in sales, service and parts",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"A mid-size group: service-booking bot.",m:["care","lead"],src:"https://www.cbinsights.com/company/aljomaih-automotive-company/alternatives-competitors"},
+{i:"automotive",c:"Abdul Latif Jameel Motors",city:"Jeddah",reg:"National",seg:"Enterprise",t:"C",sz:"Toyota and Lexus nationwide since 1955",ph:"800 122 0022",wa:"",em:"",web:"alj.com",so:"",hook:"A logo target. Large internal IT, so expect a long cycle.",m:["gov","care"],src:"https://www.sayarabay.com/new-cars/lexus/dealers/jeddah/lexus-automall-313"},
+// LAST MILE
+{i:"lastmile",c:"AJEX",city:"National",reg:"National",seg:"Mid-market",t:"A",sz:"17 escalated complaints per 100k parcels (TGA Q2 2025)",ph:"",wa:"",em:"",web:"",so:"",hook:"Mid-table on the published complaint ranking: “let's get you to the top 5”.",m:["care","gov"],src:"https://saudigazette.com.sa/article/653593"},
+{i:"lastmile",c:"Starlinks",city:"National",reg:"National",seg:"Mid-market",t:"A",sz:"26 escalated complaints per 100k (TGA Q2 2025)",ph:"",wa:"",em:"",web:"",so:"",hook:"A high complaint rate is the clearest pain hook on the list.",m:["care","lead"],src:"https://saudigazette.com.sa/article/653593"},
+{i:"lastmile",c:"Delex",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"A",sz:"Last-mile and cold-chain for e-stores in Riyadh",ph:"",wa:"",em:"",web:"",so:"",hook:"Serves e-stores, so white-label resale to each merchant.",m:["gov","care"],src:"https://www.tryoto.com/otopedia/blog/شركات-توصيل-شحنات-بالسعودية"},
+{i:"lastmile",c:"SMSA Express",city:"Riyadh",reg:"National",seg:"Enterprise",t:"B",sz:"20+ years; same-day service",ph:"",wa:"",em:"",web:"",so:"",hook:"15 complaints per 100k in Q2 2025 and 11 in Q3 2026: improving, but visible.",m:["care","gov"],src:"https://saudigazette.com.sa/article/665780/saudi-arabia/parcel-deliveries-in-saudi-arabia-surpass-54-million-in-q3-2026"},
+{i:"lastmile",c:"RedBox",city:"National",reg:"National",seg:"Mid-market",t:"B",sz:"Smart-locker network",ph:"",wa:"",em:"",web:"",so:"",hook:"Locker pickup FAQs (codes, expiry) suit a bot well.",m:["care","lead"],src:"https://saudigazette.com.sa/article/653593"},
+{i:"lastmile",c:"Naqel Express (SPL group)",city:"Riyadh",reg:"National",seg:"Enterprise",t:"C",sz:"Lowest complaint rate (2 per 100k)",ph:"",wa:"",em:"",web:"naqelexpress.com",so:"",hook:"Already the best performer, so a weak pain hook. Enterprise logo target only.",m:["gov"],src:"https://www.saudigazette.com.sa/article/653593/SAUDI-ARABIA/Saudi-parcel-deliveries-exceed-50-million-in-Q2-2025"},
+// HOTELS
+{i:"hotels",c:"Boudl Hotels & Resorts",city:"Riyadh (HQ)",reg:"National",seg:"Enterprise",t:"A",sz:"60+ hotels; Boudl, Aber, Braira and Narcissus brands",ph:"920000666",wa:"",em:"reservation@boudl.com · info@boudl.com",web:"boudl.com",so:"",hook:"Four brands and 60+ properties, so a near-perfect multi-tenant Governance fit. Start with one Boudl apart-hotel.",m:["gov","care","lead"],src:"https://www.eyeofriyadh.com/directory/details/9104_boudl-hotel"},
+{i:"hotels",c:"Elaf Hotels",city:"Makkah / Madinah / Jeddah / Riyadh",reg:"Makkah",seg:"Enterprise",t:"A",sz:"Pilgrim-focused hotels with group stays",ph:"",wa:"",em:"",web:"elafhotels.com",so:"",hook:"Pilgrim groups plus multilingual guests: combine with the Umrah pitch.",m:["care","gov"],src:"https://www.elafhotels.com"},
+{i:"hotels",c:"Rafa Hotel Suites",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"Hotel apartments",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"Serviced apartments with long-stay guests need in-stay request routing.",m:["care","lead"],src:"https://www.eyeofriyadh.com/directory/category/133_hotel-apartments"},
+{i:"hotels",c:"Almuhaidb Hotel Apartments",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"B",sz:"Hotel-apartment brand",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"Several properties, so per-property departments.",m:["care","gov"],src:"https://www.eyeofriyadh.com/directory/category/133_hotel-apartments"},
+{i:"hotels",c:"Park House Hotel Apartment",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"Hotel apartments",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"Direct-booking lead capture to cut OTA commissions.",m:["lead","care"],src:"https://www.eyeofriyadh.com/directory/category/133_hotel-apartments"},
+// HOME SERVICES
+{i:"homeservices",c:"Maintenance Manager Company",city:"National",reg:"National",seg:"Mid-market",t:"A",sz:"AC, appliance and pest control; in-house technicians and ERP",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"Already has an ERP, so Agentor becomes the WhatsApp front-door feeding it.",m:["care","lead"],src:"https://www.eyeofriyadh.com/directory/details/14251_maintenance-manager"},
+{i:"homeservices",c:"UFCC (AC maintenance plans)",city:"KSA",reg:"National",seg:"Mid-market",t:"A",sz:"Silver, Gold and Platinum AC contracts",ph:"",wa:"",em:"",web:"ufcc.net",so:"",hook:"A contract business, so pre-summer renewal campaigns plus emergency triage.",m:["lead","care"],src:"https://ufcc.net/en/services/ac-maintenance-plans/"},
+{i:"homeservices",c:"The Healthy Home (KSA)",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"Premium AC and duct cleaning",ph:"",wa:"",em:"",web:"thehealthyhome.me",so:"",hook:"A premium brand needs on-brand content and fast quotes.",m:["mkt","care"],src:"https://thehealthyhome.me/en/sa/services/ac-services-in-riyadh"},
+{i:"homeservices",c:"Ajeer",city:"KSA",reg:"National",seg:"Mid-market",t:"B",sz:"Home-maintenance and installation platform",ph:"011 510 7114 (unified)",wa:"",em:"",web:"iajeer.com",so:"",hook:"A platform with complaints routed by phone: an automated ticket-routing pitch.",m:["care","gov"],src:"https://www.iajeer.com/en"},
+// PROPERTY MGMT
+{i:"propmgmt",c:"Al-Amayer Property Management",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"A",sz:"Furnished apartments and retail leasing",ph:"920014740",wa:"",em:"",web:"",so:"Aqar listings",hook:"Very active on Aqar, so leasing-lead capture plus a tenant-request bot.",m:["care","lead"],src:"https://sa.aqar.fm/en/user/988986"},
+{i:"propmgmt",c:"Marvela Compound",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"A",sz:"Residential compound, 11–50 staff",ph:"+966 59 699 1750",wa:"",em:"",web:"marvelacompound.com",so:"",hook:"Compound residents want instant maintenance updates: a one-compound pilot.",m:["care","gov"],src:"https://www.zoominfo.com/c/marvela-compound/1311184203"},
+{i:"propmgmt",c:"Menassat Realty Company",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"B",sz:"Property management, auctions, marketing, valuation",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"Several lines, so departments plus a marketing Content Engine.",m:["gov","mkt"],src:"https://www.eyeofriyadh.com/directory/details/8539_menassat-realty-company"},
+{i:"propmgmt",c:"Edarah Facility Management",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"B",sz:"Property and FM since 2012; residential compounds",ph:"",wa:"",em:"",web:"",so:"",hook:"Serves compounds and embassies, so SLA reporting to owners.",m:["gov","care"],src:"https://www.slideshare.net/slideshow/edarah/71415936"},
+{i:"propmgmt",c:"Nascom Facilities Management",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"FM company (MEFMA member)",ph:"",wa:"",em:"",web:"nascom.sa",so:"MEFMA directory",hook:"Reach through the MEFMA member directory.",m:["care","gov"],src:"https://mefma.org/?p=43880"},
+{i:"propmgmt",c:"IFAS (Innovative Facility Management Services)",city:"Riyadh",reg:"Riyadh",seg:"Mid-market",t:"B",sz:"Total FM provider",ph:"",wa:"",em:"",web:"ifas-ksa.com",so:"MEFMA directory (development director listed)",hook:"Pitches single-contract total FM, so one platform for all tenant requests.",m:["gov","care"],src:"https://mefma.org/?p=57657"},
+{i:"propmgmt",c:"Hamat Property",city:"National",reg:"National",seg:"Enterprise",t:"C",sz:"10+ malls in 9 cities",ph:"",wa:"",em:"",web:"",so:"",hook:"Mall shopper engagement plus tenant comms: a larger, later deal.",m:["mkt","gov"],src:"https://www.eyeofriyadh.com/directory/details/10222_hamat-property"},
+// INSURANCE
+{i:"insurance",c:"Trust Insurance Brokers (TIB)",city:"Riyadh",reg:"National",seg:"Mid-market",t:"A",sz:"Independent broker since 1999; early SAMA licensee",ph:"",wa:"",em:"",web:"",so:"GulfTalent / Eye of Riyadh",hook:"A service-led independent broker, so renewal and claim-update automation.",m:["lead","care"],src:"https://www.gulftalent.com/companies/trust-insurance-brokers-tib"},
+{i:"insurance",c:"Gulf Insurance & Reinsurance Brokers Co.",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"Growing broker",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"Growth stage, so quote-lead capture.",m:["lead","care"],src:"https://www.eyeofriyadh.com/directory/details/7761_gulf-insurance-reinsurance-brokers-co"},
+{i:"insurance",c:"Solutions Insurance & Reinsurance Broker",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"Since 2006",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"Retail and SME lines: renewal reminders.",m:["lead","care"],src:"https://www.eyeofriyadh.com/directory/details/5154_solutions-insurance-reinsurance-broker"},
+{i:"insurance",c:"Diamond Policy Insurance Broker",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"SAMA-licensed broker",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"Positions on service standards, so SLA proof.",m:["care","lead"],src:"https://www.eyeofriyadh.com/directory/details/6952_diamond-policy-insurance-broker"},
+{i:"insurance",c:"Al Mamoon Insurance Broker",city:"Jeddah",reg:"Makkah",seg:"Mid-market",t:"B",sz:"Risk management and broking",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"Corporate clients, so a broker-responsiveness pitch (82% stat).",m:["care","gov"],src:"https://www.eyeofriyadh.com/directory/details/5398_al-mamoon-insurance-broker"},
+{i:"insurance",c:"Bcare (Broker Care)",city:"Riyadh",reg:"National",seg:"Mid-market",t:"B",sz:"Digital insurance broker",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"A high-volume motor-quote audience, so WhatsApp quote follow-up.",m:["lead","care"],src:"https://www.eyeofriyadh.com/directory/details/7794_bcare-ksa"},
+{i:"insurance",c:"Lockton Insurance Brokers KSA",city:"Riyadh",reg:"Riyadh",seg:"Enterprise",t:"C",sz:"Global broker",ph:"",wa:"",em:"",web:"global.lockton.com",so:"",hook:"Global IT stack: an enterprise logo target.",m:["gov"],src:"https://global.lockton.com/offices/mena-ksa"},
+{i:"insurance",c:"Namar Insurance Brokerage",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"X",sz:"Suspended by the Insurance Authority from 27 Jul 2026",ph:"",wa:"",em:"",web:"",so:"",hook:"DO NOT CONTACT: suspended for violations, including use of unlicensed sellers.",m:["care"],src:"https://www.ia.gov.sa/en/media-center/news/116"},
+// PHARMACY
+{i:"pharmacy",c:"Zahrat Al Rawdah Pharmacies",city:"Jeddah / Riyadh",reg:"National",seg:"Mid-market",t:"A",sz:"Branch numbers above 130",ph:"054 433 3736 (branch 117, Jeddah)",wa:"",em:"",web:"",so:"SFDA registry",hook:"A mid-size chain that's large enough to need Governance and small enough to decide quickly.",m:["care","gov","lead"],src:"https://www.sfda.gov.sa/en/list_registered_pharmacies?page=14"},
+{i:"pharmacy",c:"Adel Pharmacies",city:"Qassim (Buraydah, Al Rass)",reg:"Qassim",seg:"Mid-market",t:"A",sz:"Regional chain (branch no. 38+)",ph:"055 091 5455 (branch 30)",wa:"",em:"",web:"",so:"SFDA registry",hook:"A regional leader where Google-hours accuracy and refill reminders win.",m:["lead","care"],src:"https://www.sfda.gov.sa/en/list-registered-pharmacies?page=15"},
+{i:"pharmacy",c:"Lemon / Durrat Lemon Pharmacies",city:"Riyadh / Saihat",reg:"National",seg:"Mid-market",t:"A",sz:"Chain (branch no. 108+)",ph:"011 434 3800 (Durrat Lemon 2)",wa:"",em:"",web:"",so:"SFDA registry",hook:"A mid-size chain: a non-clinical WhatsApp FAQ bot.",m:["care","lead"],src:"https://www.sfda.gov.sa/en/list-registered-pharmacies?page=1"},
+{i:"pharmacy",c:"Al Afiah Pharmacies",city:"Riyadh / Khobar",reg:"National",seg:"SMB",t:"B",sz:"Small chain",ph:"011 490 9999 (Third Afiah)",wa:"",em:"",web:"",so:"SFDA registry",hook:"Small chain: start with Google Business Profile sync.",m:["lead"],src:"https://www.sfda.gov.sa/en/list_registered_pharmacies?page=14"},
+{i:"pharmacy",c:"United Pharmacies (Aster)",city:"National",reg:"National",seg:"Enterprise",t:"B",sz:"Aster DM GCC group; 350+ branch numbers",ph:"012 651 1504 (branch 104, 24h, Jeddah)",wa:"",em:"",web:"",so:"SFDA registry",hook:"Expanding in KSA, so a pilot in one city.",m:["care","gov"],src:"https://www.sfda.gov.sa/en/list_registered_pharmacies?page=14"},
+{i:"pharmacy",c:"Nahdi Medical Company",city:"Jeddah HQ",reg:"National",seg:"Enterprise",t:"C",sz:"1,217 stores; Tadawul 4164",ph:"920024673",wa:"",em:"",web:"",so:"SFDA registry",hook:"The market leader: a logo target with a long cycle.",m:["gov"],src:"https://www.sfda.gov.sa/en/list-registered-pharmacies?page=18"},
+{i:"pharmacy",c:"Al-Dawaa Medical Services",city:"Khobar HQ",reg:"National",seg:"Enterprise",t:"C",sz:"975+ pharmacies in 145+ cities; Tadawul 4163",ph:"",wa:"",em:"",web:"",so:"",hook:"A logo target.",m:["gov"],src:"https://eg.linkedin.com/in/gamil697"},
+// VETS
+{i:"vets",c:"Pets Houses",city:"Eastern Province + Riyadh",reg:"Eastern",seg:"Mid-market",t:"A",sz:"10–11 branches and clinics in KSA and Bahrain; 24h online store",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"A clinic, retail and e-commerce mix, so three departments, a care bot and campaigns.",m:["care","gov","lead"],src:"https://www.eyeofriyadh.com/directory/details/10819_pets-houses"},
+{i:"vets",c:"Advanced Pet Clinic (Alefah)",city:"Riyadh (Al Muruj)",reg:"Riyadh",seg:"SMB",t:"A",sz:"Popular Riyadh clinic",ph:"+966 50 052 1919",wa:"",em:"",web:"",so:"instagram.com/alefah.sa",hook:"Instagram-active, so a DM-booking bot plus pet-content Reels.",m:["care","mkt"],src:"https://destinationksa.com/top-5-pet-vet-clinics-in-riyadh/"},
+{i:"vets",c:"Petopia Vet Clinic",city:"Jeddah (Al Shati)",reg:"Makkah",seg:"SMB",t:"A",sz:"Open 24/7; pet relocation",ph:"920033654",wa:"",em:"",web:"",so:"",hook:"Already 24/7, so the bot covers night-time triage and relocation FAQs.",m:["care","lead"],src:"https://soulofsaudi.com/?p=18391"},
+{i:"vets",c:"Tilad Veterinary Center",city:"Riyadh (Ar Rimal)",reg:"Riyadh",seg:"SMB",t:"B",sz:"Pets plus camels, horses and livestock",ph:"+966 53 433 3312",wa:"",em:"",web:"tilad.com.sa",so:"",hook:"Mixed clientele: route pet versus livestock enquiries.",m:["care","gov"],src:"https://destinationksa.com/top-5-pet-vet-clinics-in-riyadh/"},
+{i:"vets",c:"Fluff N' Woof Specialist Veterinary",city:"Riyadh (Al Qirawan)",reg:"Riyadh",seg:"SMB",t:"B",sz:"Specialist clinic",ph:"+966 53 442 9329",wa:"",em:"",web:"fluffnwoof.com",so:"",hook:"A booking bot plus vaccine reminders.",m:["care","lead"],src:"https://destinationksa.com/top-5-pet-vet-clinics-in-riyadh/"},
+{i:"vets",c:"European Veterinary Clinic",city:"Jeddah",reg:"Makkah",seg:"SMB",t:"B",sz:"Clinic with an emergency line",ph:"+966 12 667 6330",wa:"",em:"",web:"mypetsa.com",so:"",hook:"Has a separate emergency line, so bot triage reduces load on it.",m:["care"],src:"https://soulofsaudi.com/?p=18391"},
+{i:"vets",c:"International Animal Care Center",city:"Jeddah (Az Zahra)",reg:"Makkah",seg:"SMB",t:"B",sz:"All-in-one pet destination",ph:"920011973",wa:"",em:"",web:"",so:"",hook:"Many services, so a unified inbox and campaigns.",m:["care","lead"],src:"https://soulofsaudi.com/?p=18391"},
+{i:"vets",c:"Elite Veterinary Specialist Clinic",city:"Riyadh",reg:"Riyadh",seg:"SMB",t:"B",sz:"Specialist clinic since 2013",ph:"",wa:"",em:"",web:"",so:"Eye of Riyadh listing",hook:"Positions on client service, so fast replies reinforce the brand.",m:["care","mkt"],src:"https://www.eyeofriyadh.com/directory/details/10682_elite-veterinary-clinic"},
+// GYMS
+{i:"gyms",c:"Armah Sports",city:"Riyadh (Al-Nakheel)",reg:"National",seg:"Enterprise",t:"A",sz:"Listed (9590); rolling out 50 smart clubs",ph:"+966 11 838 6000",wa:"",em:"",web:"",so:"",hook:"A “smart club” strategy: AI member comms fits the narrative.",m:["lead","care","gov"],src:"https://www.saudiexchange.sa/Resources/fsPdf/18072_5186_2026-03-08_14-50-35_en.pdf"},
+{i:"gyms",c:"NuYu Fitness",city:"Riyadh",reg:"National",seg:"Mid-market",t:"A",sz:"Women-only premium chain; corporate wellness",ph:"920007576",wa:"",em:"",web:"",so:"",hook:"Premium membership, so retention flows at month 2 and month 12 pay back fast.",m:["lead","care","mkt"],src:"https://www.cbinsights.com/company/nuyu-fitness"},
+{i:"gyms",c:"GymNation KSA",city:"Riyadh and others",reg:"National",seg:"Mid-market",t:"B",sz:"6 KSA gyms; 25k+ members, 44% first-time",ph:"",wa:"",em:"",web:"gymnation.com",so:"",hook:"Many first-time gym users, which is the highest silent-churn risk.",m:["lead","care"],src:"https://www.healthclubmanagement.co.uk/health-club-management-press-releases/GymNation-eyes-rapid-Middle-East-expansion/354465"},
+{i:"gyms",c:"Gold's Gym KSA (Batterjee Holding)",city:"Jeddah and others",reg:"Makkah",seg:"Mid-market",t:"B",sz:"Franchise clubs (7 in Jeddah)",ph:"+966 12 228 2830",wa:"",em:"",web:"",so:"",hook:"A franchise with male and female branches, so departments per club.",m:["gov","lead"],src:"https://destinationksa.com/top-five-gyms-in-jeddah/"},
+{i:"gyms",c:"Body Masters (Amwal Al Khaleej)",city:"National",reg:"National",seg:"Mid-market",t:"B",sz:"The #2 chain by locations",ph:"",wa:"",em:"",web:"",so:"",hook:"Mid-range pricing and a big base, so automated win-back campaigns.",m:["lead","mkt"],src:"https://statista.com/statistics/1496649/saudi-arabia-leading-fitness-centers-by-number-of-locations"},
+{i:"gyms",c:"Fitness Time (Leejam Sports)",city:"National",reg:"National",seg:"Enterprise",t:"C",sz:"Largest network in KSA and UAE",ph:"",wa:"",em:"",web:"",so:"",hook:"A logo target.",m:["gov"],src:"https://200listedsecurities.saudiexchange.sa/Resources/200ListedSecurities/consumer_discretionary/leejam_sports_company.html"}
+];
+
+const MOD={care:"💬 Care",mkt:"🎨 Content",lead:"🎯 Leads",gov:"🛡️ Governance"};
+const TN={A:"🔥 A · HOT",B:"🌤 B · WARM",C:"🏢 C · ENTERPRISE",X:"⛔ AVOID"};
+const TORD={A:0,B:1,C:2,X:3};
+const st={tier:new Set(),seg:new Set(),mod:new Set(),reach:new Set(),q:"",ind:"",reg:"",sort:"tier"};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// KPIs
+(function(){
+  const n=L.length, c=t=>L.filter(x=>x.t===t).length, reach=L.filter(x=>x.ph||x.wa||x.em).length;
+  $("#kpis").innerHTML=`
+  <div class="kpi"><b>${n}</b><span>businesses profiled</span></div>
+  <div class="kpi"><b>${Object.keys(IND).length}</b><span>industries merged from 4 runs</span></div>
+  <div class="kpi a"><b>${c("A")}</b><span>🔥 Tier A, approach now</span></div>
+  <div class="kpi b"><b>${c("B")}</b><span>🌤 Tier B, nurture</span></div>
+  <div class="kpi c"><b>${c("C")}</b><span>🏢 Tier C, enterprise logos</span></div>
+  <div class="kpi"><b>${reach}</b><span>📞 with a public phone, WhatsApp or email</span></div>`;
+})();
+
+// matrix
+function drawMatrix(){
+  const keys=Object.keys(IND).sort((a,b)=>IND[b].s-IND[a].s);
+  $("#matrix").innerHTML=keys.map(k=>{const d=IND[k];const cnt=L.filter(x=>x.i===k).length;const hot=L.filter(x=>x.i===k&&x.t==="A").length;
+    return `<div class="ind ${st.ind===k?"on":""}" data-k="${k}"><div class="e">${d.e}</div><div class="sc">${d.s.toFixed(1)}<small>/10</small></div>
+    <h4>${esc(d.n)}</h4><span class="cls">${esc(d.cls)}</span><div class="bar"><i style="width:${d.s*10}%"></i></div>
+    <div class="ft"><span>${cnt} leads · ${hot} hot</span><span>${d.runs}</span></div></div>`}).join("");
+  document.querySelectorAll(".ind").forEach(el=>el.onclick=()=>{st.ind=st.ind===el.dataset.k?"":el.dataset.k;$("#fInd").value=st.ind;drawMatrix();render();$("#leadsTop").scrollIntoView({behavior:"smooth"})});
+}
+
+// selects
+(function(){
+  Object.keys(IND).sort((a,b)=>IND[a].n.localeCompare(IND[b].n)).forEach(k=>$("#fInd").insertAdjacentHTML("beforeend",`<option value="${k}">${IND[k].e} ${esc(IND[k].n)}</option>`));
+  [...new Set(L.map(x=>x.reg))].sort().forEach(r=>$("#fReg").insertAdjacentHTML("beforeend",`<option>${esc(r)}</option>`));
+})();
+
+function filtered(){
+  const q=st.q.toLowerCase();
+  let r=L.filter(x=>{
+    if(st.ind&&x.i!==st.ind)return false;
+    if(st.reg&&x.reg!==st.reg)return false;
+    if(st.tier.size&&!st.tier.has(x.t))return false;
+    if(st.seg.size&&!st.seg.has(x.seg))return false;
+    if(st.mod.size&&!st.mod.has(x.m[0]))return false;
+    if(st.reach.has("phone")&&!(x.ph||x.wa))return false;
+    if(q&&!(`${x.c} ${x.city} ${x.reg} ${x.hook} ${x.sz} ${IND[x.i].n}`.toLowerCase().includes(q)))return false;
+    return true;});
+  if(st.sort==="tier")r.sort((a,b)=>TORD[a.t]-TORD[b.t]||IND[b.i].s-IND[a.i].s||a.c.localeCompare(b.c));
+  if(st.sort==="score")r.sort((a,b)=>IND[b.i].s-IND[a.i].s||TORD[a.t]-TORD[b.t]);
+  if(st.sort==="name")r.sort((a,b)=>a.c.localeCompare(b.c));
+  return r;
+}
+const row=(k,v)=>`<span>${k}</span><div>${v?esc(v):'<span class="na">not found publicly</span>'}</div>`;
+function render(){
+  const r=filtered();
+  $("#count").textContent=`${r.length} of ${L.length} businesses`;
+  $("#leads").innerHTML=r.length?r.map(x=>{const d=IND[x.i];return `<article class="lc ${x.t}">
+    <div class="top"><div><h3>${esc(x.c)}</h3><div class="sub2">${d.e} ${esc(d.n)} · ${esc(x.city)}</div></div><span class="tier ${x.t}">${TN[x.t]}</span></div>
+    <div class="tags"><span class="t">${esc(x.seg)}</span><span class="t">📍 ${esc(x.reg)}</span>${x.m.map((m,i)=>`<span class="m ${m}" style="${i?'opacity:.75':''}">${MOD[m]}${i?'':' · lead'}</span>`).join("")}</div>
+    <div class="note">${esc(x.sz)}</div>
+    <div class="hook"><b>Opening hook</b>${esc(x.hook)}</div>
+    <div class="ct">${row("Phone",x.ph)}${x.wa?row("WhatsApp",x.wa):""}${x.em?row("Email",x.em):""}${row("Website",x.web)}${x.so?row("Other",x.so):""}</div>
+    <div class="foot"><a href="${esc(x.src)}" target="_blank" rel="noopener">Source ↗</a><span class="note">Verify before outreach</span></div>
+  </article>`}).join(""):`<div class="empty">No businesses match these filters.</div>`;
+}
+
+// events
+$("#q").oninput=e=>{st.q=e.target.value;render()};
+$("#fInd").onchange=e=>{st.ind=e.target.value;drawMatrix();render()};
+$("#fReg").onchange=e=>{st.reg=e.target.value;render()};
+$("#fSort").onchange=e=>{st.sort=e.target.value;render()};
+document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{const s=st[b.dataset.f];s.has(b.dataset.v)?s.delete(b.dataset.v):s.add(b.dataset.v);b.classList.toggle("on");render()});
+$("#reset").onclick=()=>{["tier","seg","mod","reach"].forEach(k=>st[k].clear());st.q=st.ind=st.reg="";st.sort="tier";$("#q").value="";$("#fInd").value="";$("#fReg").value="";$("#fSort").value="tier";document.querySelectorAll(".chip.on").forEach(c=>c.classList.remove("on"));drawMatrix();render()};
+$("#csv").onclick=()=>{
+  const h=["Tier","Company","Industry","Industry score","Segment","City","Region","Lead module","Other modules","Footprint","Opening hook","Phone","WhatsApp","Email","Website","Other channels","Source","Status","Last contact","Next step"];
+  const q=v=>`"${String(v||"").replace(/"/g,'""')}"`;
+  const lines=[h.map(q).join(",")].concat(filtered().map(x=>[x.t,x.c,IND[x.i].n,IND[x.i].s,x.seg,x.city,x.reg,MOD[x.m[0]].replace(/^\S+ /,""),x.m.slice(1).map(m=>MOD[m].replace(/^\S+ /,"")).join(" | "),x.sz,x.hook,x.ph,x.wa,x.em,x.web,x.so,x.src,x.t==="X"?"Do not contact":"New","",""].map(q).join(",")));
+  const blob=new Blob(["﻿"+lines.join("\r\n")],{type:"text/csv;charset=utf-8"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="Agentor-Leads-filtered.csv";a.click();
+};
+
+// playbooks
+$("#playbooks").innerHTML=Object.keys(IND).sort((a,b)=>IND[b].s-IND[a].s).map(k=>{const d=IND[k];const cnt=L.filter(x=>x.i===k).length;
+  return `<details class="pb"><summary><span style="font-size:24px">${d.e}</span>${esc(d.n)}<span class="sc2">Score ${d.s.toFixed(1)} · ${cnt} leads · ${d.runs}</span></summary>
+  <div class="pbb"><div><h5>Pains from the reports</h5><ul>${d.pains.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>
+  <h5>Modules, in pitch order</h5><div class="tags">${d.mods.map(m=>`<span class="m ${m}">${MOD[m]}</span>`).join("")}</div>
+  <h5 style="margin-top:14px">Entry offer</h5><div class="offer">${esc(d.offer)}</div></div>
+  <div><h5>First message (English)</h5><div class="msg">${esc(d.en)}</div><h5>First message (Arabic)</h5><div class="msg ar">${esc(d.ar)}</div></div></div></details>`}).join("");
+
+// sources
+$("#srcs").innerHTML=[...new Set(L.map(x=>x.src))].map(u=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,"").slice(0,95))}</a></li>`).join("");
+
+drawMatrix();render();
+</script>
+</body>
+</html>

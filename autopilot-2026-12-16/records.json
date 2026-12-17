@@ -1,0 +1,586 @@
+[
+ {
+  "id": "opp-makkah-001",
+  "i": "umrah",
+  "c": "Awtaad Makkah for Umrah Services",
+  "city": "Makkah",
+  "reg": "Makkah",
+  "seg": "SMB",
+  "t": "A",
+  "sz": "Nusuk-listed Umrah provider (Makkah)",
+  "ph": "+966546255233",
+  "wa": "+966546255233",
+  "em": "",
+  "web": "awttadmakkah.com",
+  "so": "x.com/awtadb2c",
+  "hook": "Awtaad's Nusuk profile routes every call and WhatsApp chat through one mobile line, so a 24/7 multilingual WhatsApp bot could cut first-reply time to minutes before the Ramadan peak.",
+  "m": [
+   "care",
+   "lead"
+  ],
+  "src": "https://umrah.nusuk.sa/sp/profile/f8cc0000-fd48-56b2-12d2-08de530020f5",
+  "signals": [
+   {
+    "claim": "Single mobile line used for both phone and WhatsApp on Nusuk profile; support email obfuscated, no ratings shown",
+    "url": "https://umrah.nusuk.sa/sp/profile/f8cc0000-fd48-56b2-12d2-08de530020f5"
+   }
+  ],
+  "pitch": "A free 14-day pilot on one Nusuk package: a 24/7 multilingual WhatsApp bot with a package/visa/itinerary FAQ knowledge base and human takeover on its shared mobile line, plus social (X/Instagram) lead capture into a follow-up list.",
+  "qa_status": "fixed",
+  "qa_notes": "Name, Makkah, ph/wa +966546255233 (company line, no named person), web awttadmakkah.com and signal verified on src. Instagram link on src is malformed, so so swapped to x.com/awtadb2c (shown cleanly on src). Removed unsupported 'Ministry licensing risk' claim from hook. Regulator: no named MoHU suspension found (MoHU 2026 suspension notices do not name firms); listings still live on Nusuk.",
+  "value": 3,
+  "probability": 4,
+  "priority": 12,
+  "tier_action": "Next",
+  "rank": 3,
+  "decision": "Pursue Now",
+  "keep": true,
+  "decision_reason": "Beachhead Umrah, tier A; single shared phone/WhatsApp line ahead of Ramadan peak, direct WhatsApp reach."
+ },
+ {
+  "id": "opp-makkah-002",
+  "i": "umrah",
+  "c": "Golden Service Agency for Umrah Services",
+  "city": "Makkah",
+  "reg": "Makkah",
+  "seg": "SMB",
+  "t": "A",
+  "sz": "Nusuk-listed Umrah agency; sells packages on Nusuk",
+  "ph": "+966122636777",
+  "wa": "",
+  "em": "",
+  "web": "golden-service.co",
+  "so": "",
+  "hook": "Golden Service's Nusuk package pages list only a landline open 9am-9pm on working days and no WhatsApp number, so Agentor could give it a 24/7 WhatsApp channel ahead of the Ramadan peak.",
+  "m": [
+   "care",
+   "lead"
+  ],
+  "src": "https://umrah.nusuk.sa/available-packages/f4390000-56b2-0050-b24a-08ddeaddc37f",
+  "signals": [
+   {
+    "claim": "Nusuk package pages list only a landline (+966 12 263 6777, working days 9AM-9PM) and no WhatsApp number; the 'send us a WhatsApp' line is Nusuk's generic template",
+    "url": "https://umrah.nusuk.sa/available-packages/f4390000-56b2-0050-b24a-08ddeaddc37f"
+   }
+  ],
+  "pitch": "A free 14-day pilot on one Nusuk package: a dedicated WhatsApp number with a multilingual package FAQ bot and human takeover, plus web/social lead capture so package enquiries no longer depend on a landline.",
+  "qa_status": "fixed",
+  "qa_notes": "Phone +966122636777 verified as provider-specific: same number on 2 Golden Service packages (src and https://umrah.nusuk.sa/available-packages/f4390000-56b2-0050-65a3-08ddeae82e53); other providers' packages show other numbers, and MoHU's own lines are 1966/+966920002814 (gulfnews). web from src link; golden-service.co blocked fetching. Signal reworded: WhatsApp invite is Nusuk boilerplate. Regulator: no named MoHU suspension found (MoHU 2026 suspension notices do not name firms); listings still live on Nusuk.",
+  "value": 3,
+  "probability": 4,
+  "priority": 12,
+  "tier_action": "Next",
+  "rank": 5,
+  "decision": "Pursue Now",
+  "keep": true,
+  "decision_reason": "Beachhead Umrah, tier A; landline-only 9-9 working days with no WhatsApp before Ramadan peak."
+ },
+ {
+  "id": "opp-makkah-003",
+  "i": "umrah",
+  "c": "Bawabat Alsafar Company for Umrah Services",
+  "city": "Makkah",
+  "reg": "Makkah",
+  "seg": "SMB",
+  "t": "B",
+  "sz": "Nusuk-listed; multiple packages live on Nusuk",
+  "ph": "+966920004345",
+  "wa": "",
+  "em": "",
+  "web": "",
+  "so": "",
+  "hook": "Bawabat Alsafar runs several live Nusuk packages on one 9200 line open 9am-9pm on working days, so a 24/7 multilingual WhatsApp bot could cut first-reply time to minutes before the Ramadan peak.",
+  "m": [
+   "care",
+   "lead"
+  ],
+  "src": "https://umrah.nusuk.sa/available-packages/f4ee0000-56b2-0050-5af9-08dddea75f39",
+  "signals": [
+   {
+    "claim": "Several active Nusuk packages, all listing one 9200 line (working days 9AM-9PM) and no provider WhatsApp number",
+    "url": "https://umrah.nusuk.sa/available-packages/f4ee0000-56b2-0050-5af9-08dddea75f39"
+   },
+   {
+    "claim": "Another active package listing for same provider with the same 9200 number",
+    "url": "https://umrah.nusuk.sa/available-packages/b8bb0000-56b2-0050-bd66-08dd5b59182c"
+   }
+  ],
+  "pitch": "A free 14-day pilot on one of its live Nusuk packages: a multilingual WhatsApp bot that answers package, visa and itinerary questions with team SLA monitoring and human takeover, plus lead lists per package for automated follow-up.",
+  "qa_status": "fixed",
+  "qa_notes": "+966920004345 kept: shown only on Bawabat Alsafar packages (src, b8bb..., https://umrah.nusuk.sa/available-packages/ec270000-56b2-0050-b8fc-08ddee265675, .../403b0000-56b2-0050-19d8-08dd454552fc); not Nusuk/MoHU's line (1966/+966920002814) and other providers show their own numbers. No independent web hit for the number. Removed '24h WhatsApp SLA' signal and hook claim: that text is Nusuk's template on every package. Website link on src (mayada.azq1.com) unreachable, not added. Regulator: no named MoHU suspension found (MoHU 2026 suspension notices do not name firms); listings still live on Nusuk.",
+  "value": 3,
+  "probability": 3,
+  "priority": 9,
+  "tier_action": "Next",
+  "rank": 8,
+  "decision": "Nurture",
+  "keep": true,
+  "decision_reason": "Beachhead Umrah with real landline-only signal, but tier B, no web/WhatsApp and lower probability."
+ },
+ {
+  "id": "opp-riyadh-004",
+  "i": "salon",
+  "c": "Pompadour Salon",
+  "city": "Riyadh",
+  "reg": "Riyadh",
+  "seg": "SMB",
+  "t": "A",
+  "sz": "Single ladies salon, Riyadh",
+  "ph": "+966114656996",
+  "wa": "",
+  "em": "pompadour.sa@gmail.com",
+  "web": "",
+  "so": "instagram.com/pompadoursalon",
+  "hook": "Pompadour lists no website or online booking, only phone lines and a Gmail inbox, so a bot answering its Instagram DMs and taking booking requests after hours could cut first-reply time to minutes.",
+  "m": [
+   "care",
+   "mkt"
+  ],
+  "src": "https://www.eyeofriyadh.com/directory/details/3184_pompadour-salon",
+  "signals": [
+   {
+    "claim": "No website or online booking listed; bookings rely on a landline and mobile plus a Gmail address",
+    "url": "https://www.eyeofriyadh.com/directory/details/3184_pompadour-salon"
+   }
+  ],
+  "pitch": "A bilingual Instagram DM and WhatsApp booking bot built on its service menu, with human takeover, plus the first month of Reels and carousels from the Content Engine.",
+  "qa_status": "fixed",
+  "qa_notes": "Name, Riyadh, ph +966114656996, em, Instagram and signal verified on src (src also lists mobile +966542786896, not added). Softened hook: removed implied 'late-night requests go unanswered' claim. Regulator: no suspension/penalty news found.",
+  "value": 2,
+  "probability": 4,
+  "priority": 8,
+  "tier_action": "Later",
+  "rank": 12,
+  "decision": "Nurture",
+  "keep": false,
+  "decision_reason": "Tier A salon but low value (single small salon, Later); revisit after salon pilots."
+ },
+ {
+  "id": "opp-riyadh-005",
+  "i": "salon",
+  "c": "German Beauty Center",
+  "city": "Riyadh",
+  "reg": "Riyadh",
+  "seg": "SMB",
+  "t": "A",
+  "sz": "Ladies beauty center, Al Sulimaniyah",
+  "ph": "+966114660204",
+  "wa": "+966551314433",
+  "em": "",
+  "web": "",
+  "so": "instagram.com/german_beauty_center",
+  "hook": "German Beauty Center juggles three phone lines and a WhatsApp link with no online booking, so one 24/7 bot could take bookings from all those channels in one place.",
+  "m": [
+   "care",
+   "mkt"
+  ],
+  "src": "https://www.eyeofriyadh.com/directory/details/3186_german-beauty-center",
+  "signals": [
+   {
+    "claim": "Three separate phone lines and a WhatsApp link but no website or online booking listed",
+    "url": "https://www.eyeofriyadh.com/directory/details/3186_german-beauty-center"
+   }
+  ],
+  "pitch": "Free setup of a bilingual WhatsApp and Instagram booking bot on its service menu that sits in front of its existing WhatsApp link, with human takeover, plus a month of Reels and carousels.",
+  "qa_status": "pass",
+  "qa_notes": "Name, Riyadh (Al Sulimaniyah), ph +966114660204, wa +966551314433 (business line, no named person), Instagram and 3-lines/no-booking signal verified on src. Regulator: no suspension/penalty news found.",
+  "value": 3,
+  "probability": 4,
+  "priority": 12,
+  "tier_action": "Next",
+  "rank": 4,
+  "decision": "Pursue Now",
+  "keep": true,
+  "decision_reason": "Tier A salon; three lines plus WhatsApp and no booking - consolidation pain, direct WhatsApp reach."
+ },
+ {
+  "id": "opp-jeddah-006",
+  "i": "salon",
+  "c": "Bouthaina Salon",
+  "city": "Jeddah",
+  "reg": "Makkah",
+  "seg": "SMB",
+  "t": "A",
+  "sz": "3 branches (Tahlia, Al-Muhammadiyah, Abhur)",
+  "ph": "+966558414168",
+  "wa": "",
+  "em": "info@bouthaina.com",
+  "web": "bouthaina.com",
+  "so": "instagram.com/bouthainasalon",
+  "hook": "Bouthaina is listed among Jeddah's top salons yet serves three branches from one mobile line with no online booking, so Agentor could turn that brand demand into booked chairs around the clock.",
+  "m": [
+   "care",
+   "lead",
+   "mkt"
+  ],
+  "src": "https://bouthaina.com/",
+  "signals": [
+   {
+    "claim": "3 Jeddah branches served by one listed mobile line; no online booking on website",
+    "url": "https://bouthaina.com/"
+   },
+   {
+    "claim": "Featured among top Jeddah beauty salons (brand demand)",
+    "url": "https://www.listmag.com/en/see-do/spa-wellness/top-beauty-salons-jeddah"
+   }
+  ],
+  "pitch": "A 24/7 bilingual WhatsApp and Instagram booking bot that routes each request to the right branch (Tahlia, Al-Muhammadiyah, Abhur) with human takeover, plus Google Business Profile sync for all three branches and a month of on-brand Reels.",
+  "qa_status": "pass",
+  "qa_notes": "Name, 3 branches, ph 0558414168 (salon line), info@, Instagram, no online booking verified on bouthaina.com; Jeddah and top-salon listing verified on listmag signal. Regulator: no suspension/penalty news found.",
+  "value": 4,
+  "probability": 4,
+  "priority": 16,
+  "tier_action": "Now",
+  "rank": 1,
+  "decision": "Pursue Now",
+  "keep": true,
+  "decision_reason": "Top-ranked (Now): 3 branches on one mobile line, no online booking, proven brand demand; beachhead salon."
+ },
+ {
+  "id": "opp-riyadh-007",
+  "i": "realestate",
+  "c": "Nozul Real Estate",
+  "city": "Riyadh",
+  "reg": "Riyadh",
+  "seg": "SMB",
+  "t": "B",
+  "sz": "Real estate marketing company, Riyadh",
+  "ph": "+966920004193",
+  "wa": "",
+  "em": "info@nozul.com.sa",
+  "web": "nozul.sa",
+  "so": "instagram.com/Nozul11",
+  "hook": "Nozul markets property for a living but takes inbound enquiries through a single 920 line and an info@ inbox, so instant WhatsApp qualification could cut first-reply time to minutes.",
+  "m": [
+   "care",
+   "lead"
+  ],
+  "src": "https://www.eyeofriyadh.com/directory/details/10169_nozul-real-estate",
+  "signals": [
+   {
+    "claim": "Specialist real-estate marketing firm (inbound lead volume) on a single 920 line and info@ email",
+    "url": "https://www.eyeofriyadh.com/directory/details/10169_nozul-real-estate"
+   }
+  ],
+  "pitch": "A 2-week pilot on one project's enquiries: a bilingual WhatsApp/Instagram bot that replies instantly, qualifies budget and district and books viewings, plus lead lists with automated follow-up and a before/after response-time report.",
+  "qa_status": "fixed",
+  "qa_notes": "Name, Riyadh, ph 920004193, info@nozul.com.sa, nozul.sa, Instagram Nozul11 and signal verified on src (ignored a third-party commenter's personal contacts). Removed unsupported 'paid leads' claim. Regulator: no suspension/penalty news found.",
+  "value": 3,
+  "probability": 3,
+  "priority": 9,
+  "tier_action": "Next",
+  "rank": 9,
+  "decision": "Nurture",
+  "keep": true,
+  "decision_reason": "Good real-estate fit but single 920/info@ only and pain partly inferred from business type."
+ },
+ {
+  "id": "opp-alkhobar-008",
+  "i": "realestate",
+  "c": "Adeer Real Estate Service Company",
+  "city": "Al Khobar",
+  "reg": "Eastern",
+  "seg": "Mid-market",
+  "t": "B",
+  "sz": "Founded 2013; full-service brokerage/marketing, Eastern Province",
+  "ph": "+966920004024",
+  "wa": "",
+  "em": "info@adeer.com",
+  "web": "adeer.com",
+  "so": "instagram.com/adeerksa",
+  "hook": "Adeer's new 12-month mandate to market and sell Sumou Holding's Jeddah Oases land project should bring a fresh wave of buyer enquiries, and Agentor could help it reply to each one within minutes.",
+  "m": [
+   "lead",
+   "care"
+  ],
+  "src": "https://www.eyeofriyadh.com/directory/details/5068_adeer",
+  "signals": [
+   {
+    "claim": "Sold the Sumou Al-Khobar project (over SAR 1.8bn, ~$480M) at public auction, April 2022",
+    "url": "https://english.aawsat.com/home/article/3568546/adeer-company-sells-real-estate-project-480-million-east-saudi-arabia?page=2"
+   },
+   {
+    "claim": "July 2026: 12-month marketing and sales contract with Sumou Holding for the ~707k sqm Jeddah Oases land project",
+    "url": "https://english.mubasher.info/news/4639558/Adeer-Real-Estate-pens-marketing-agreement-with-Sumou-Holding/"
+   }
+  ],
+  "pitch": "A 2-week pilot on one project's enquiries: web/social lead capture into lists with automated outreach, an instant bilingual WhatsApp qualifier that books viewings, and a before/after report on response time and viewings booked.",
+  "qa_status": "fixed",
+  "qa_notes": "Name, Al Khobar, founded 2013, ph 920004024, info@adeer.com, adeer.com, Instagram verified on src. Corrected signals (the $480M was a 2022 auction sale; Sumou deal is Jeddah Oases, Jul 2026); hook rewritten without the 'large pipeline' claim. CMA item found is a 2024 Nomu listing approval, not a sanction. Regulator: no suspension/penalty news found.",
+  "value": 4,
+  "probability": 3,
+  "priority": 12,
+  "tier_action": "Next",
+  "rank": 6,
+  "decision": "Nurture",
+  "keep": true,
+  "decision_reason": "Strong event signal (new Sumou mandate) but mid-market brokerage via generic 920 line - slower buying cycle."
+ },
+ {
+  "id": "opp-riyadh-009",
+  "i": "realestate",
+  "c": "Bussma Real Estate",
+  "city": "Riyadh",
+  "reg": "Riyadh",
+  "seg": "SMB",
+  "t": "B",
+  "sz": "LLC founded 2008; valuation, marketing, property management",
+  "ph": "+966920002033",
+  "wa": "",
+  "em": "info@gobussma.com",
+  "web": "gobussma.com",
+  "so": "instagram.com/gobussma",
+  "hook": "Bussma handles both tenant and buyer enquiries through its 920 line, a landline and an info@ inbox, so Agentor's ticket routing could get each request to the right team quickly without adding front-desk staff.",
+  "m": [
+   "care",
+   "lead"
+  ],
+  "src": "https://www.eyeofriyadh.com/directory/details/1062_bussma-real-estate",
+  "signals": [
+   {
+    "claim": "Runs property management plus marketing (tenant and buyer enquiries) on a 920 line, a landline and an info@ email",
+    "url": "https://www.eyeofriyadh.com/directory/details/1062_bussma-real-estate"
+   }
+  ],
+  "pitch": "A bilingual WhatsApp bot that splits tenant maintenance requests (logged and routed as tickets with SLA tracking) from buyer enquiries (qualified and passed to agents), plus lead capture and automated follow-up for its listings.",
+  "qa_status": "fixed",
+  "qa_notes": "Name, Riyadh, LLC 2008, services, ph 920002033, info@gobussma.com, web, Instagram verified on src. Fixed hook/signal: src lists two lines (920 plus +966114456060), not one. Regulator: no suspension/penalty news found.",
+  "value": 3,
+  "probability": 3,
+  "priority": 9,
+  "tier_action": "Next",
+  "rank": 10,
+  "decision": "Nurture",
+  "keep": false,
+  "decision_reason": "Decent fit (tenant + buyer routing) but generic lines, tier B; not kept - slot given to dental for industry balance."
+ },
+ {
+  "id": "opp-riyadh-010",
+  "i": "carrental",
+  "c": "Al Falah for Rent Car",
+  "city": "Riyadh",
+  "reg": "Riyadh",
+  "seg": "Mid-market",
+  "t": "B",
+  "sz": "15 locations across central, eastern and western regions; limousine in Riyadh/Jeddah/Dammam",
+  "ph": "+966112065550",
+  "wa": "",
+  "em": "info@alfalahrentcar.com",
+  "web": "alfalahrentcar.com",
+  "so": "twitter.com/alfalahrentcar",
+  "hook": "Al Falah lists 15 branches and limousine service in Riyadh, Jeddah and Dammam behind one landline, so a 24/7 WhatsApp layer routing to each branch could speed up replies on bookings and pickup changes.",
+  "m": [
+   "care",
+   "lead",
+   "gov"
+  ],
+  "src": "https://www.eyeofriyadh.com/new/directory/details/2170_al-falah-for-rent-car",
+  "signals": [
+   {
+    "claim": "15 locations nationwide plus limousine service in 3 cities, all on one listed landline",
+    "url": "https://www.eyeofriyadh.com/new/directory/details/2170_al-falah-for-rent-car"
+   }
+  ],
+  "pitch": "A pilot at one counter: a bilingual WhatsApp bot for booking, deposit, damage and document FAQs with dispute routing to billing on an SLA timer, then rollout across 15 locations with Google Business Profile sync and per-branch usage/cost tracking.",
+  "qa_status": "fixed",
+  "qa_notes": "Name, Riyadh, ph +966112065550, info@, web, Twitter, 15 branches and limousine cities verified on src. Softened hook (removed implied claim that requests get lost). Regulator: no suspension/penalty news found.",
+  "value": 5,
+  "probability": 3,
+  "priority": 15,
+  "tier_action": "Next",
+  "rank": 2,
+  "decision": "Pursue Now",
+  "keep": true,
+  "decision_reason": "Highest value (p15): 15 branches plus limousine behind one landline; clear routing pain, reachable HQ line."
+ },
+ {
+  "id": "opp-riyadh-011",
+  "i": "carrental",
+  "c": "AutoWorld",
+  "city": "Riyadh",
+  "reg": "Riyadh",
+  "seg": "Mid-market",
+  "t": "C",
+  "sz": "Operational leasing/fleet company founded by SEDCO in 1981",
+  "ph": "+966920000991",
+  "wa": "",
+  "em": "clientservice@autoworld.com.sa",
+  "web": "autoworld.com.sa",
+  "so": "linkedin.com/company/autoworldksa",
+  "hook": "AutoWorld serves government and corporate fleet clients through a clientservice@ mailbox and a 920 line, so SLA-tracked ticket routing could give those B2B accounts faster, measurable responses.",
+  "m": [
+   "care",
+   "lead"
+  ],
+  "src": "https://www.eyeofriyadh.com/directory/details/2171_autoworld",
+  "signals": [
+   {
+    "claim": "B2B fleet leasing for government and corporates handled via a clientservice@ mailbox and 920 line",
+    "url": "https://www.eyeofriyadh.com/directory/details/2171_autoworld"
+   }
+  ],
+  "pitch": "A bilingual WhatsApp and web assistant in front of its clientservice@ mailbox that answers fleet-leasing FAQs and routes service requests as tickets with SLA monitoring, plus lead capture and automated outreach for corporate fleet enquiries.",
+  "qa_status": "pass",
+  "qa_notes": "Name, Riyadh, SEDCO 1981, government/corporate clients, ph 920000991, clientservice@, web, LinkedIn verified on src. Regulator: no suspension/penalty news found.",
+  "value": 4,
+  "probability": 2,
+  "priority": 8,
+  "tier_action": "Later",
+  "rank": 13,
+  "decision": "Drop",
+  "keep": false,
+  "decision_reason": "Weak fit: tier C enterprise B2B fleet leasing (SEDCO), low probability, mailbox-only reach."
+ },
+ {
+  "id": "opp-jeddah-012",
+  "i": "carrental",
+  "c": "AutoRent Car Rental",
+  "city": "Jeddah",
+  "reg": "Makkah",
+  "seg": "SMB",
+  "t": "B",
+  "sz": "Jeddah listing of AutoRent (group HQ Dubai)",
+  "ph": "+966541471020",
+  "wa": "",
+  "em": "bookings@autorent-me.com",
+  "web": "autorent-me.com",
+  "so": "linkedin.com/company/autorentllc",
+  "hook": "AutoRent's Jeddah listing shows bookings via a mobile number and a bookings@ email with no WhatsApp, so a 24/7 WhatsApp bot could capture renters who expect an instant reply.",
+  "m": [
+   "care",
+   "lead"
+  ],
+  "src": "https://www.eyeofriyadh.com/directory/details/2172_autorent",
+  "signals": [
+   {
+    "claim": "Jeddah bookings via a mobile number and bookings@ email; no Saudi 920 line or WhatsApp listed",
+    "url": "https://www.eyeofriyadh.com/directory/details/2172_autorent"
+   }
+  ],
+  "pitch": "A dedicated Saudi WhatsApp booking channel with a bilingual bot for availability, deposit and document questions and human takeover, plus web lead capture feeding its bookings@ team.",
+  "qa_status": "fixed",
+  "qa_notes": "Name, Jeddah, Dubai HQ, ph +966541471020 (booking line, no named person), bookings@, web, LinkedIn verified on src. Softened hook ('only' not provable beyond the listing). Regulator: no suspension/penalty news found.",
+  "value": 3,
+  "probability": 2,
+  "priority": 6,
+  "tier_action": "Later",
+  "rank": 14,
+  "decision": "Drop",
+  "keep": false,
+  "decision_reason": "Foreign HQ (Dubai) likely decides; local Jeddah listing only, low probability."
+ },
+ {
+  "id": "opp-riyadh-013",
+  "i": "dental",
+  "c": "Ebtsamatac Dental Center",
+  "city": "Riyadh",
+  "reg": "Riyadh",
+  "seg": "SMB",
+  "t": "B",
+  "sz": "Dental & orthodontic center since 1997, in-house lab",
+  "ph": "+966920003492",
+  "wa": "",
+  "em": "info@ebtsamatac.com",
+  "web": "ebtsamatac.med.sa",
+  "so": "instagram.com/ebtsamatacclinic",
+  "hook": "Ebtsamatac's long-running orthodontic practice generates recurring appointments on a 9200 line and info@ inbox, so a non-clinical booking/FAQ bot (no medical advice) could handle reschedules and reminders around the clock.",
+  "m": [
+   "care",
+   "mkt"
+  ],
+  "src": "https://www.eyeofriyadh.com/directory/details/1045_ebtsamatac-clinic",
+  "signals": [
+   {
+    "claim": "Established orthodontic center (recurring appointment volume) on a 9200 line and info@ email",
+    "url": "https://www.eyeofriyadh.com/directory/details/1045_ebtsamatac-clinic"
+   }
+  ],
+  "pitch": "A non-clinical bilingual WhatsApp bot for booking, rescheduling, reminders and pricing/insurance FAQs (clinical questions handed to staff), plus on-brand orthodontic content for its Instagram.",
+  "qa_status": "pass",
+  "qa_notes": "Name, Riyadh, 1997, lab, orthodontics, ph 920003492, info@, web, Instagram verified on src. Regulator: no suspension/penalty news found.",
+  "value": 3,
+  "probability": 2,
+  "priority": 6,
+  "tier_action": "Later",
+  "rank": 15,
+  "decision": "Drop",
+  "keep": false,
+  "decision_reason": "Inferred-only pain (assumed appointment volume), lowest rank, generic 9200/info@ reach."
+ },
+ {
+  "id": "opp-jeddah-014",
+  "i": "dental",
+  "c": "AQUA Dent Clinics",
+  "city": "Jeddah",
+  "reg": "Makkah",
+  "seg": "SMB",
+  "t": "A",
+  "sz": "Corniche Rd clinic; 4.8 from 313 Google reviews",
+  "ph": "+966920035788",
+  "wa": "+966920035788",
+  "em": "",
+  "web": "aquadentistry.com",
+  "so": "snapchat.com/add/aquadentistry",
+  "hook": "AQUA Dent shares one 9200 number for both calls and WhatsApp bookings, so a non-clinical booking/FAQ bot (no medical advice) could answer chats instantly while the front desk handles calls.",
+  "m": [
+   "care",
+   "lead"
+  ],
+  "src": "https://www.zavis.ai/ar/sa/directory/jeddah/dental/aqua-dent-clinics-jeddah",
+  "signals": [
+   {
+    "claim": "Bookings by phone and WhatsApp on the same 9200 number (shared channel for calls and chats)",
+    "url": "https://www.zavis.ai/ar/sa/directory/jeddah/dental/aqua-dent-clinics-jeddah"
+   }
+  ],
+  "pitch": "A non-clinical WhatsApp booking and FAQ bot on its existing 9200 WhatsApp number with human takeover for anything clinical, plus Google Business Profile sync to keep its well-reviewed listing current.",
+  "qa_status": "pass",
+  "qa_notes": "Name, Jeddah, ph/wa 920035788, web, 4.8/313 verified on src and aquadentistry.com. Snapchat verified on https://www.snapchat.com/add/aquadentistry (AQUA Clinics, Jeddah, links aquadentistry.com and the same number). Regulator: no suspension/penalty news found.",
+  "value": 3,
+  "probability": 3,
+  "priority": 9,
+  "tier_action": "Next",
+  "rank": 7,
+  "decision": "Nurture",
+  "keep": true,
+  "decision_reason": "Tier A, direct 9200 WhatsApp, good reviews, but mid priority and weaker pain signal; non-beachhead dental."
+ },
+ {
+  "id": "opp-alkhobar-015",
+  "i": "dental",
+  "c": "Dental House Clinics",
+  "city": "Al Khobar",
+  "reg": "Eastern",
+  "seg": "SMB",
+  "t": "B",
+  "sz": "Corniche, Al Khobar; 4.1 from 301 Google reviews",
+  "ph": "+966920002721",
+  "wa": "",
+  "em": "info@dentalhouseclinics.com",
+  "web": "dentalhouseclinics.com",
+  "so": "instagram.com/dentalhouseclinics",
+  "hook": "Dental House's 4.1 Google rating from 301 reviews trails its peers, so a non-clinical booking/FAQ bot (no medical advice) that answers patients in minutes, 24/7, could help close that patient-experience gap.",
+  "m": [
+   "care",
+   "lead"
+  ],
+  "src": "https://www.zavis.ai/ar/sa/directory/khobar/dental/dental-house-clinics",
+  "signals": [
+   {
+    "claim": "Google rating 4.1 from 301 reviews, below the 8 other Al Khobar dental listings on the same page (4.4-5.0)",
+    "url": "https://www.zavis.ai/ar/sa/directory/khobar/dental/dental-house-clinics"
+   }
+  ],
+  "pitch": "A one-branch pilot of a non-clinical WhatsApp booking, reminder and FAQ bot with human takeover, plus Google Business Profile sync and a missed-demand report.",
+  "qa_status": "fixed",
+  "qa_notes": "Name, Al Khobar, ph 920002721, web, 4.1/301 verified on src. Added em and Instagram from official site http://www.dentalhouseclinics.com/. Signal reworded to the peer list shown on src. Regulator: no suspension/penalty news found.",
+  "value": 3,
+  "probability": 3,
+  "priority": 9,
+  "tier_action": "Next",
+  "rank": 11,
+  "decision": "Nurture",
+  "keep": true,
+  "decision_reason": "Observed below-peer rating (4.1 vs 4.4-5.0) is a real patient-experience hook, but generic 920 line; kept for dental balance."
+ }
+]

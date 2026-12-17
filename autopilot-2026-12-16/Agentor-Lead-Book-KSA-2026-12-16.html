@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentor Lead Book · KSA Prospects</title>
+<style>
+:root{
+  --ink:#111827;--ink2:#374151;--muted:#6b7280;--faint:#9ca3af;
+  --bg:#f8f8f6;--card:#fff;--line:#e5e7eb;--line2:#d1d5db;--soft:#f3f4f6;
+  --accent:#1e3a5f;--accent-soft:#eef2f7;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:15px;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+/* cover */
+.cover{background:#fff;border-top:4px solid var(--accent);border-bottom:1px solid var(--line);padding:48px 0 72px}
+.kick{display:inline-block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.cover h1{font-size:clamp(30px,4vw,44px);line-height:1.15;margin:12px 0 14px;font-weight:700;letter-spacing:-.015em;color:var(--ink)}
+.cover h1 em{font-style:normal;color:var(--accent)}
+.cover p{max-width:780px;font-size:16px;color:var(--ink2);margin:0}
+.meta{margin-top:18px;font-size:12.5px;color:var(--muted);padding-top:14px;border-top:1px solid var(--line);max-width:780px}
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:-40px 0 0;position:relative;z-index:2;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 1px 2px rgba(17,24,39,.04)}
+.kpi{padding:16px 20px}
+.kpi+.kpi{border-left:1px solid var(--line)}
+.kpi b{display:block;font-size:26px;line-height:1.15;font-weight:600;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.kpi span{font-size:12px;color:var(--muted)}
+.kpi.a b{color:var(--accent)}
+h2.sec{font-size:22px;font-weight:600;margin:56px 0 6px;letter-spacing:-.01em;padding-bottom:10px;border-bottom:1px solid var(--line)}
+p.sub{color:var(--muted);margin:10px 0 22px;max-width:860px;font-size:14.5px}
+/* legend */
+.legend{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.leg{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.leg b{display:block;margin-bottom:4px;font-weight:600;font-size:14px}
+.leg small{color:var(--muted);font-size:13px}
+.leg.A{border-top:3px solid var(--accent)}.leg.B{border-top:3px solid #6b8bb3}.leg.C{border-top:3px solid #9ca3af}.leg.X{border-top:3px solid #d1d5db}
+.mods{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.m{display:inline-flex;align-items:center;font-size:11.5px;font-weight:500;padding:2px 8px;border-radius:4px;color:var(--ink2);background:#fff;border:1px solid var(--line2);white-space:nowrap}
+/* industry matrix */
+.matrix{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.ind{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;cursor:pointer;transition:border-color .15s,box-shadow .15s;position:relative}
+.ind:hover{border-color:var(--line2);box-shadow:0 2px 8px rgba(17,24,39,.06)}
+.ind.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.ind .e{display:none}
+.ind h4{margin:0 52px 4px 0;font-size:14.5px;font-weight:600;line-height:1.3}
+.ind .sc{position:absolute;top:14px;right:16px;font-weight:600;font-size:18px;font-variant-numeric:tabular-nums;color:var(--ink)}
+.ind .sc small{display:block;font-size:10px;font-weight:500;color:var(--faint);text-align:right}
+.ind .bar{height:4px;border-radius:2px;background:var(--soft);margin:12px 0 8px;overflow:hidden}
+.ind .bar i{display:block;height:100%;background:var(--accent)}
+.ind .ft{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.ind .cls{display:inline-block;font-size:11px;color:var(--muted)}
+/* filters */
+.filters{position:sticky;top:0;z-index:5;background:rgba(248,248,246,.96);backdrop-filter:blur(6px);padding:14px 0 12px;border-bottom:1px solid var(--line)}
+.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.frow+.frow{margin-top:10px}
+input[type=search],select{font:inherit;font-size:13.5px;padding:8px 11px;border:1px solid var(--line2);border-radius:6px;background:#fff;color:var(--ink)}
+input[type=search]:focus,select:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+input[type=search]{flex:1 1 260px}
+.chip{font:inherit;font-size:12.5px;font-weight:500;padding:5px 11px;border-radius:6px;border:1px solid var(--line2);background:#fff;color:var(--ink2);cursor:pointer}
+.chip:hover{border-color:var(--muted)}
+.chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.lbl{font-size:11px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-right:2px}
+.btn{font:inherit;font-size:13px;font-weight:500;padding:8px 14px;border-radius:6px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line2)}
+.count{font-size:12.5px;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}
+/* leads */
+.leads{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px;margin:18px 0 10px}
+.lc{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.lc.X{background:#fafafa}.lc.X h3{color:var(--muted)}
+.lc .top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.lc h3{margin:0;font-size:16px;font-weight:600;line-height:1.3}
+.lc .sub2{font-size:12.5px;color:var(--muted);margin-top:2px}
+.tier{font-size:10.5px;font-weight:600;letter-spacing:.04em;padding:3px 8px;border-radius:4px;white-space:nowrap;text-transform:uppercase;border:1px solid}
+.tier.A{background:var(--accent);border-color:var(--accent);color:#fff}
+.tier.B{background:var(--accent-soft);border-color:#c7d3e3;color:var(--accent)}
+.tier.C{background:var(--soft);border-color:var(--line2);color:var(--ink2)}
+.tier.X{background:#fff;border-color:var(--line2);color:var(--faint)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.t{font-size:11.5px;padding:2px 8px;border-radius:4px;background:var(--soft);color:var(--ink2);font-weight:500}
+.hook{font-size:13.5px;color:var(--ink2);border-left:2px solid var(--accent);padding:2px 0 2px 12px}
+.hook b{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:block;font-weight:600}
+.ct{display:grid;grid-template-columns:76px 1fr;gap:4px 10px;font-size:13px;background:var(--soft);border-radius:6px;padding:10px 12px;font-variant-numeric:tabular-nums}
+.ct span{color:var(--muted);font-weight:500}
+.ct .na{color:var(--faint);font-style:italic;font-weight:400}
+.note{font-size:12.5px;color:var(--muted)}
+.lc .foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.lc .foot a{font-size:12px;font-weight:500}
+/* playbooks */
+details.pb{background:#fff;border:1px solid var(--line);border-radius:8px;margin:8px 0;overflow:hidden}
+details.pb summary{list-style:none;cursor:pointer;padding:14px 20px;display:flex;align-items:center;gap:12px;font-weight:600;font-size:15px}
+details.pb summary::-webkit-details-marker{display:none}
+details.pb summary:before{content:"";width:7px;height:7px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(-45deg);transition:transform .15s;flex:none}
+details.pb[open] summary:before{transform:rotate(45deg)}
+details.pb summary .sc2{margin-left:auto;font-size:12.5px;color:var(--muted);font-weight:400;font-variant-numeric:tabular-nums}
+details.pb[open] summary{border-bottom:1px solid var(--line);background:#fcfcfb}
+.pbb{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.pbb > div{padding:18px 20px}
+.pbb > div+div{border-left:1px solid var(--line)}
+.pbb h5{margin:0 0 8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.pbb ul{margin:0 0 14px;padding-left:18px;font-size:14px;color:var(--ink2)}
+.pbb .tags{margin-bottom:4px}
+.msg{background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:12px 14px;font-size:14px;margin-bottom:12px}
+.msg.ar{direction:rtl;text-align:right;font-size:15px}
+.offer{background:var(--accent-soft);border-radius:6px;padding:10px 12px;font-size:14px;color:var(--ink2)}
+/* plan */
+.plan{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.wk{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px}
+.wk b{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.wk h4{margin:4px 0 8px;font-weight:600;font-size:15px}
+.wk ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink2)}
+.warn{background:#fff;border:1px solid var(--line);border-left:3px solid var(--ink2);border-radius:8px;padding:16px 20px;font-size:14px;color:var(--ink2);margin-top:16px}
+.warn li{margin-bottom:6px}
+.src{columns:2;column-gap:32px;font-size:12.5px;color:var(--muted)}
+.src li{break-inside:avoid;margin-bottom:5px;word-break:break-word}
+footer{margin-top:56px;background:#fff;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;padding:22px 0}
+.empty{padding:40px;text-align:center;color:var(--muted);background:#fff;border-radius:8px;border:1px dashed var(--line2)}
+@media(max-width:900px){.wrap{padding:0 18px}.kpis{grid-template-columns:repeat(3,1fr)}.kpi:nth-child(4){border-left:0}.kpi:nth-child(n+4){border-top:1px solid var(--line)}.legend,.plan{grid-template-columns:1fr 1fr}.pbb{grid-template-columns:1fr}.pbb>div+div{border-left:0;border-top:1px solid var(--line)}.src{columns:1}.leads{grid-template-columns:1fr}}
+@media print{body{background:#fff}.filters,.btn{display:none}.lc,.ind,.wk{break-inside:avoid}.cover{border-top-color:var(--accent);-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* ---- style_3_ksa overrides ---- */
+:root{--ink:#14201a;--ink2:#36423b;--muted:#68736c;--faint:#9aa39d;--bg:#f7f5ef;--line:#e4e0d5;--line2:#d3cec0;--soft:#f2efe7;
+  --accent:#0b5d3b;--accent-soft:#e9f2ed;--gold:#a8844c;--gold-soft:#f6efe2}
+body{font-family:Inter,"IBM Plex Sans Arabic","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+[lang=ar],.ar,.msg.ar{font-family:"IBM Plex Sans Arabic","Segoe UI","Noto Naskh Arabic",Tahoma,sans-serif}
+.cover{border-top:0;position:relative;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%230b5d3b' stroke-width='1' opacity='.09'%3E%3Crect x='16' y='16' width='24' height='24'/%3E%3Crect x='16' y='16' width='24' height='24' transform='rotate(45 28 28)'/%3E%3Ccircle cx='28' cy='28' r='5'/%3E%3C/g%3E%3C/svg%3E") repeat;background-size:56px}
+.cover:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--accent) 0 82%,var(--gold) 82% 100%)}
+.cover .wrap{position:relative}
+.cover .wrap:after{content:"";position:absolute;inset:-48px -20px -72px;background:linear-gradient(90deg,#fff 0 55%,rgba(255,255,255,.75));z-index:-1}
+.cover{isolation:isolate}
+.coverrow{display:flex;justify-content:space-between;align-items:flex-start;gap:24px}
+.cover h1.ar{font-size:clamp(22px,2.6vw,30px);font-weight:600;color:var(--accent);margin:0 0 4px;direction:rtl;text-align:right;letter-spacing:0;line-height:1.4}
+.arside{flex:none;text-align:right;direction:rtl;padding-top:2px}
+.arside small{display:block;font-size:13px;color:var(--muted)}
+.ksa-badge{display:inline-flex;gap:8px;align-items:center;margin-top:10px;font-size:11.5px;color:var(--ink2);border:1px solid var(--line2);border-radius:4px;padding:3px 9px;background:#fff;direction:ltr}
+.ksa-badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.meta b{color:var(--ink2);font-weight:500}
+h2.sec{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);position:relative}
+h2.sec:after{content:"";position:absolute;left:0;bottom:-1px;width:56px;height:2px;background:var(--gold)}
+h2.sec .ar{font-size:17px;font-weight:500;color:var(--accent);direction:rtl}
+.leg.A{border-top-color:var(--accent)}.leg.B{border-top-color:#5f9479}.leg.C{border-top-color:var(--gold)}.leg.X{border-top-color:#cfcabd}
+.tier.B{border-color:#c4dacd}
+.tier.C{background:var(--gold-soft);border-color:#e3d3b4;color:#7a5f33}
+.wk b{color:var(--gold)}
+.ct div{direction:ltr;unicode-bidi:plaintext}
+.warn{border-left-color:var(--gold)}
+footer{border-top:3px solid var(--accent)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer .ar{direction:rtl}
+@media(max-width:900px){.coverrow{flex-direction:column}.arside{text-align:left;direction:ltr}.cover h1.ar{text-align:left}h2.sec{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="wrap">
+    <div class="coverrow"><div><span class="kick">Agentor · agentor.sa · AutoPilot Lead Book</span></div><div class="arside" lang="ar"><h1 class="ar">دليل العملاء المحتملين</h1><small>المملكة العربية السعودية · أجنتور</small></div></div>
+    <h1>From research to <em>real Saudi prospects</em>.</h1>
+    <p>10 verified Saudi businesses, ranked by priority, with QA-checked sources and a CMO decision for each.</p>
+    <div class="meta">Prepared for Hardik · 16 Dec 2026 (IST) · Public business listings only. No personal data was collected.<br><span class="ksa-badge"><i></i>Kingdom of Saudi Arabia · Riyadh time (AST, UTC+3) · <span id="hijri" data-d="2026-12-16"></span></span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="kpis" id="kpis"></div>
+
+  <h2 class="sec"><span>How the leads are classified</span><span class="ar" lang="ar">منهجية التصنيف</span></h2>
+  <p class="sub">Each company gets one <b>priority tier</b> (how soon to approach), one <b>segment</b> (company size and sales-cycle length) and a <b>lead module</b>: the Agentor feature that opens the conversation. Use the filters below to slice the list any way you need.</p>
+  <div class="legend">
+    <div class="leg A"><b>Tier A: Hot, approach this week</b><small>Mid-market or SMB, a visible pain that matches Agentor, a reachable public line, and a decision-maker close to the owner. Short sales cycle.</small></div>
+    <div class="leg B"><b>Tier B: Warm, nurture</b><small>Good fit, but no direct line found yet, or a slower buyer. Reach out via LinkedIn or the website form, then follow up.</small></div>
+    <div class="leg C"><b>Tier C: Strategic enterprise</b><small>Large listed groups. Long procurement and existing vendors. Use them as logo targets once you have 3–5 case studies.</small></div>
+    <div class="leg X"><b>Do not contact / low fit</b><small>Suspended by a regulator, or already running a competing bot. Kept on the list so nobody wastes time on them.</small></div>
+  </div>
+  <div class="mods">
+    <span class="m care">AI Care &amp; Sales Chat</span>
+    <span class="m mkt">Content Engine</span>
+    <span class="m lead">Campaigns, Leads &amp; Sync</span>
+    <span class="m gov">Super Admin &amp; Governance</span>
+  </div>
+
+  <h2 class="sec"><span>15 industries, consolidated and ranked</span><span class="ar" lang="ar">القطاعات المستهدفة</span></h2>
+  <p class="sub">Industry score (0–10) comes from the AutoPilot opportunity research. Click a tile to filter the lead list; click it again to clear.</p>
+  <div class="matrix" id="matrix"></div>
+
+  <h2 class="sec" id="leadsTop"><span>Prospect list</span><span class="ar" lang="ar">قائمة العملاء المحتملين</span></h2>
+  <p class="sub">Contact details are public business channels taken from the source linked on each card. Verify each number before a campaign, because unified numbers and branch lines change.</p>
+</div>
+
+<div class="filters">
+  <div class="wrap">
+    <div class="frow">
+      <input type="search" id="q" placeholder="Search company, city, pain, note…">
+      <select id="fInd"><option value="">All industries</option></select>
+      <select id="fReg"><option value="">All regions</option></select>
+      <select id="fSort">
+        <option value="tier">Sort: priority tier</option>
+        <option value="score">Sort: industry score</option>
+        <option value="name">Sort: company A–Z</option>
+      </select>
+      <button class="btn" id="csv">Export filtered CSV</button>
+      <button class="btn ghost" id="reset">Reset</button>
+    </div>
+    <div class="frow">
+      <span class="lbl">Tier</span>
+      <button class="chip tA" data-f="tier" data-v="A">A Hot</button>
+      <button class="chip tB" data-f="tier" data-v="B">B Warm</button>
+      <button class="chip tC" data-f="tier" data-v="C">C Enterprise</button>
+      <button class="chip tX" data-f="tier" data-v="X">Avoid</button>
+      <span class="lbl" style="margin-left:10px">Size</span>
+      <button class="chip" data-f="seg" data-v="SMB">SMB</button>
+      <button class="chip" data-f="seg" data-v="Mid-market">Mid-market</button>
+      <button class="chip" data-f="seg" data-v="Enterprise">Enterprise</button>
+      <span class="lbl" style="margin-left:10px">Lead module</span>
+      <button class="chip" data-f="mod" data-v="care">Care</button>
+      <button class="chip" data-f="mod" data-v="mkt">Content</button>
+      <button class="chip" data-f="mod" data-v="lead">Leads</button>
+      <button class="chip" data-f="mod" data-v="gov">Governance</button>
+      <span class="lbl" style="margin-left:10px">Reach</span>
+      <button class="chip" data-f="reach" data-v="phone">Has phone/WhatsApp</button>
+      <span class="count" id="count"></span>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="leads" id="leads"></div>
+
+  <h2 class="sec"><span>Industry playbooks</span><span class="ar" lang="ar">القطاعات المستهدفة</span></h2>
+  <p class="sub">What hurts in each industry, according to the four reports, plus a ready-to-send first message in English and Arabic and an entry offer. Personalise the [brackets] before sending.</p>
+  <div id="playbooks"></div>
+
+  <h2 class="sec"><span>4-week outreach plan</span><span class="ar" lang="ar">خطة التواصل</span></h2>
+  <p class="sub">A simple plan to work through the Tier A list without burning numbers or reputation.</p>
+  <div class="plan">
+    <div class="wk"><b>Week 1</b><h4>Pick 3 beachhead verticals</h4><ul><li>Recommended: Umrah operators, salons and spas, real-estate brokerages. They have the highest scores and are WhatsApp-native with short sales cycles.</li><li>Call Tier A unified numbers and ask for the marketing or operations manager.</li><li>Do a mystery-shop test: send each one a WhatsApp or Instagram DM after hours and log their reply time. That's your opening hook.</li></ul></div>
+    <div class="wk"><b>Week 2</b><h4>Personalised first touch</h4><ul><li>Email or LinkedIn message using the playbook opener, with their own mystery-shop result in the first line.</li><li>Offer a free 14-day pilot on one branch or channel.</li><li>Log every touch in your CRM, starting from the CSV export.</li></ul></div>
+    <div class="wk"><b>Week 3</b><h4>Demo and proof</h4><ul><li>Build a 5-minute Arabic/English demo bot trained on their public FAQ (prices, hours, services).</li><li>Show the SLA dashboard and the content calendar with their branding.</li><li>Follow up with Tier B leads via website forms.</li></ul></div>
+    <div class="wk"><b>Week 4</b><h4>Close and case study</h4><ul><li>Convert pilots to paid plans using wallet billing or packages.</li><li>Turn the first two wins into one-page case studies in Arabic and English.</li><li>Use the case studies to open Tier C enterprise conversations.</li></ul></div>
+  </div>
+  <div class="warn"><b>Compliance and good practice before outreach · <span lang="ar">الامتثال قبل التواصل</span></b>
+    <ul>
+      <li><b>Use business lines, not personal ones.</b> This list contains only company numbers, unified 920/800 lines, official emails and directory listings. Don't scrape staff mobiles.</li>
+      <li><b>No cold WhatsApp broadcasts.</b> WhatsApp Business policy requires opt-in for marketing messages, and unsolicited bulk messages can get your number blocked. Open with a call, email or LinkedIn, and use WhatsApp once they've replied.</li>
+      <li><b>Saudi PDPL.</b> Keep a record of where each contact came from (the source column) and honour opt-out requests straight away.</li>
+      <li><b>Regulated sectors.</b> In healthcare, pharmacy and insurance, position the bot as non-clinical and non-advisory. Licensed staff make every clinical or coverage decision.</li>
+      <li><b>Verify before you dial.</b> Some numbers come from directories and branch listings that may be out of date. Cards are labelled with the source so you can re-check.</li>
+    </ul>
+  </div>
+
+  <h2 class="sec"><span>Sources</span><span class="ar" lang="ar">المصادر</span></h2>
+  <p class="sub">Company and contact data comes from the public pages below. Industry pains come from the AutoPilot opportunity research.</p>
+  <ol class="src" id="srcs"></ol>
+</div>
+
+<footer><div class="wrap"><div>Agentor AutoPilot Lead Book · Contact details are public business listings and should be re-verified before use. Tier, segment and module assignments are planning judgments, not facts about the companies.</div><div class="ar" lang="ar">أجنتور · صُنع للسوق السعودي</div></div></footer>
+
+<script>
+/*DATA_START*/
+const IND = {"umrah": {"n": "Umrah & Hajj operators", "e": "🕋", "s": 9.5, "runs": "R3", "cls": "Travel & religious tourism", "pains": ["In Feb 2026 the Ministry of Hajj & Umrah suspended about 1,800 foreign agencies over service quality, so service is now a licensing risk", "Extreme peaks (Ramadan, pre-Hajj) overwhelm small teams", "The whole journey runs on WhatsApp, in Arabic, English, Urdu, Malay and Bahasa", "Flight disruptions trigger sudden waves of “what now?” messages"], "mods": ["care", "lead", "gov"], "en": "Hi [Name], during Ramadan peak your pilgrims message on WhatsApp at all hours, in five languages. Agentor answers package, visa and itinerary questions in under 2 minutes, 24/7, and gives you an SLA record you can show the Ministry. Could I set up a 14-day pilot on one of your packages?", "ar": "مرحباً [الاسم]، في موسم رمضان يتواصل معتمروكم عبر واتساب في كل وقت وبلغات متعددة. أجنتور يرد على أسئلة الباقات والتأشيرات والبرامج خلال أقل من دقيقتين على مدار الساعة، ويوفّر لكم سجلاً لمستوى الخدمة يمكن عرضه على الوزارة. هل نبدأ تجربة مجانية لمدة 14 يوماً على إحدى باقاتكم؟", "offer": "Free 14-day pilot on one Nusuk package, with a WhatsApp bot plus a multilingual FAQ knowledge base"}, "salon": {"n": "Salons, spas & medspas", "e": "💇", "s": 9.2, "runs": "R5", "cls": "Beauty & wellness", "pains": ["About 30% of calls to salons and spas go unanswered", "71% of regulars skipped a booking because it was hard to reach someone", "Most regulars call after hours", "Instagram brings attention but the DM-to-booking path breaks"], "mods": ["care", "mkt", "lead"], "en": "Hi [Name], I messaged [Salon] on Instagram at 11pm last night to book, and nobody replied until [time]. Agentor answers DMs and WhatsApp in Arabic or English, books the slot and sends reminders, so no chair stays empty. Want me to show you a 5-minute demo using your own service menu?", "ar": "مرحباً [الاسم]، راسلت [اسم الصالون] عبر إنستغرام الساعة 11 مساءً لحجز موعد ولم يصلني رد حتى [الوقت]. أجنتور يرد على الرسائل وواتساب بالعربية والإنجليزية، ويحجز الموعد ويرسل التذكيرات تلقائياً. هل أعرض عليكم نموذجاً تجريبياً مدته 5 دقائق بقائمة خدماتكم؟", "offer": "Free setup with your service menu plus the first month of Reels and carousels from the Content Engine"}, "realestate": {"n": "Real estate brokerages & developers", "e": "🏠", "s": 9.2, "runs": "R1", "cls": "Real estate", "pains": ["Only 33% of callers reach an agent, and 73% get no follow-up within 24 hours", "44% of inquiries arrive after hours", "Leads contacted within 5 minutes convert about 4× better", "Expensive portal and ad leads go cold"], "mods": ["care", "lead", "gov"], "en": "Hi [Name], most buyers sign with the first broker who replies. Agentor replies on WhatsApp and Instagram in under a minute, in Arabic or English, qualifies budget and district, and books the viewing before your agent wakes up. Can I run it on one project's ad leads for 2 weeks?", "ar": "مرحباً [الاسم]، أغلب المشترين يتعاملون مع أول وسيط يرد عليهم. أجنتور يرد عبر واتساب وإنستغرام خلال أقل من دقيقة بالعربية والإنجليزية، ويؤهل العميل حسب الميزانية والحي، ويحجز موعد المعاينة تلقائياً. هل نجربه على عملاء أحد مشاريعكم لمدة أسبوعين؟", "offer": "A 2-week pilot on one project's paid leads, with a report comparing response time and viewings booked before and after"}, "carrental": {"n": "Car rental & leasing", "e": "🚙", "s": 8.9, "runs": "R5", "cls": "Mobility", "pains": ["Hard-to-reach support, with unanswered calls and emails", "Deposit and billing disputes drag on for weeks (public Trustpilot complaints)", "Pickup changes don't reach the branch", "About 71% of KSA bookings are online, so response speed decides the sale"], "mods": ["care", "lead", "gov"], "en": "Hi [Name], renters ask the same things before pickup and worry about the same things after return: deposit, damage, documents. Agentor answers on WhatsApp in seconds, in Arabic and English, and routes disputes to billing with an SLA timer before they turn into 1-star reviews. Worth a 15-minute call?", "ar": "مرحباً [الاسم]، عملاء التأجير يسألون نفس الأسئلة قبل الاستلام ويقلقون من نفس الأمور بعد التسليم: التأمين والأضرار والمستندات. أجنتور يرد عبر واتساب خلال ثوانٍ ويحوّل النزاعات لقسم الفوترة مع مؤقت لمستوى الخدمة قبل أن تتحول إلى تقييمات سلبية. هل يناسبكم اتصال لمدة 15 دقيقة؟", "offer": "A pilot on one airport counter, with a deposit and damage FAQ bot plus dispute routing"}, "dental": {"n": "Dental & aesthetic clinic chains", "e": "🦷", "s": 8.8, "runs": "R1", "cls": "Healthcare (non-clinical)", "pains": ["Practices miss 20–38% of calls, and up to 68% at lunch", "86% of prospects who can't get through call another practice", "Chains can't see where demand is lost per branch", "Aesthetics needs a steady flow of content"], "mods": ["care", "gov", "mkt"], "en": "Hi [Name], your front desk is busy with patients, so roughly a third of calls and messages go unanswered. Agentor answers pricing, insurance and booking questions on WhatsApp in Arabic at 2 a.m., and hands anything clinical to your team. Could we pilot it on one branch?", "ar": "مرحباً [الاسم]، موظفو الاستقبال منشغلون بالمرضى، فيضيع نحو ثلث المكالمات والرسائل. أجنتور يرد على أسئلة الأسعار والتأمين والحجز عبر واتساب حتى الساعة 2 فجراً، ويحوّل أي سؤال طبي لفريقكم. هل نجربه في أحد فروعكم؟", "offer": "A one-branch pilot with non-clinical FAQs, booking, reminders and a per-branch missed-demand report"}};
+const L = [{"i": "salon", "c": "Bouthaina Salon", "city": "Jeddah", "reg": "Makkah", "seg": "SMB", "t": "A", "sz": "3 branches (Tahlia, Al-Muhammadiyah, Abhur)", "ph": "+966558414168", "wa": "", "em": "info@bouthaina.com", "web": "bouthaina.com", "so": "instagram.com/bouthainasalon", "hook": "Bouthaina is listed among Jeddah's top salons yet serves three branches from one mobile line with no online booking, so Agentor could turn that brand demand into booked chairs around the clock.", "m": ["care", "lead", "mkt"], "src": "https://bouthaina.com/"}, {"i": "carrental", "c": "Al Falah for Rent Car", "city": "Riyadh", "reg": "Riyadh", "seg": "Mid-market", "t": "B", "sz": "15 locations across central, eastern and western regions; limousine in Riyadh/Jeddah/Dammam", "ph": "+966112065550", "wa": "", "em": "info@alfalahrentcar.com", "web": "alfalahrentcar.com", "so": "twitter.com/alfalahrentcar", "hook": "Al Falah lists 15 branches and limousine service in Riyadh, Jeddah and Dammam behind one landline, so a 24/7 WhatsApp layer routing to each branch could speed up replies on bookings and pickup changes.", "m": ["care", "lead", "gov"], "src": "https://www.eyeofriyadh.com/new/directory/details/2170_al-falah-for-rent-car"}, {"i": "umrah", "c": "Awtaad Makkah for Umrah Services", "city": "Makkah", "reg": "Makkah", "seg": "SMB", "t": "A", "sz": "Nusuk-listed Umrah provider (Makkah)", "ph": "+966546255233", "wa": "+966546255233", "em": "", "web": "awttadmakkah.com", "so": "x.com/awtadb2c", "hook": "Awtaad's Nusuk profile routes every call and WhatsApp chat through one mobile line, so a 24/7 multilingual WhatsApp bot could cut first-reply time to minutes before the Ramadan peak.", "m": ["care", "lead"], "src": "https://umrah.nusuk.sa/sp/profile/f8cc0000-fd48-56b2-12d2-08de530020f5"}, {"i": "salon", "c": "German Beauty Center", "city": "Riyadh", "reg": "Riyadh", "seg": "SMB", "t": "A", "sz": "Ladies beauty center, Al Sulimaniyah", "ph": "+966114660204", "wa": "+966551314433", "em": "", "web": "", "so": "instagram.com/german_beauty_center", "hook": "German Beauty Center juggles three phone lines and a WhatsApp link with no online booking, so one 24/7 bot could take bookings from all those channels in one place.", "m": ["care", "mkt"], "src": "https://www.eyeofriyadh.com/directory/details/3186_german-beauty-center"}, {"i": "umrah", "c": "Golden Service Agency for Umrah Services", "city": "Makkah", "reg": "Makkah", "seg": "SMB", "t": "A", "sz": "Nusuk-listed Umrah agency; sells packages on Nusuk", "ph": "+966122636777", "wa": "", "em": "", "web": "golden-service.co", "so": "", "hook": "Golden Service's Nusuk package pages list only a landline open 9am-9pm on working days and no WhatsApp number, so Agentor could give it a 24/7 WhatsApp channel ahead of the Ramadan peak.", "m": ["care", "lead"], "src": "https://umrah.nusuk.sa/available-packages/f4390000-56b2-0050-b24a-08ddeaddc37f"}, {"i": "realestate", "c": "Adeer Real Estate Service Company", "city": "Al Khobar", "reg": "Eastern", "seg": "Mid-market", "t": "B", "sz": "Founded 2013; full-service brokerage/marketing, Eastern Province", "ph": "+966920004024", "wa": "", "em": "info@adeer.com", "web": "adeer.com", "so": "instagram.com/adeerksa", "hook": "Adeer's new 12-month mandate to market and sell Sumou Holding's Jeddah Oases land project should bring a fresh wave of buyer enquiries, and Agentor could help it reply to each one within minutes.", "m": ["lead", "care"], "src": "https://www.eyeofriyadh.com/directory/details/5068_adeer"}, {"i": "dental", "c": "AQUA Dent Clinics", "city": "Jeddah", "reg": "Makkah", "seg": "SMB", "t": "A", "sz": "Corniche Rd clinic; 4.8 from 313 Google reviews", "ph": "+966920035788", "wa": "+966920035788", "em": "", "web": "aquadentistry.com", "so": "snapchat.com/add/aquadentistry", "hook": "AQUA Dent shares one 9200 number for both calls and WhatsApp bookings, so a non-clinical booking/FAQ bot (no medical advice) could answer chats instantly while the front desk handles calls.", "m": ["care", "lead"], "src": "https://www.zavis.ai/ar/sa/directory/jeddah/dental/aqua-dent-clinics-jeddah"}, {"i": "umrah", "c": "Bawabat Alsafar Company for Umrah Services", "city": "Makkah", "reg": "Makkah", "seg": "SMB", "t": "B", "sz": "Nusuk-listed; multiple packages live on Nusuk", "ph": "+966920004345", "wa": "", "em": "", "web": "", "so": "", "hook": "Bawabat Alsafar runs several live Nusuk packages on one 9200 line open 9am-9pm on working days, so a 24/7 multilingual WhatsApp bot could cut first-reply time to minutes before the Ramadan peak.", "m": ["care", "lead"], "src": "https://umrah.nusuk.sa/available-packages/f4ee0000-56b2-0050-5af9-08dddea75f39"}, {"i": "realestate", "c": "Nozul Real Estate", "city": "Riyadh", "reg": "Riyadh", "seg": "SMB", "t": "B", "sz": "Real estate marketing company, Riyadh", "ph": "+966920004193", "wa": "", "em": "info@nozul.com.sa", "web": "nozul.sa", "so": "instagram.com/Nozul11", "hook": "Nozul markets property for a living but takes inbound enquiries through a single 920 line and an info@ inbox, so instant WhatsApp qualification could cut first-reply time to minutes.", "m": ["care", "lead"], "src": "https://www.eyeofriyadh.com/directory/details/10169_nozul-real-estate"}, {"i": "dental", "c": "Dental House Clinics", "city": "Al Khobar", "reg": "Eastern", "seg": "SMB", "t": "B", "sz": "Corniche, Al Khobar; 4.1 from 301 Google reviews", "ph": "+966920002721", "wa": "", "em": "info@dentalhouseclinics.com", "web": "dentalhouseclinics.com", "so": "instagram.com/dentalhouseclinics", "hook": "Dental House's 4.1 Google rating from 301 reviews trails its peers, so a non-clinical booking/FAQ bot (no medical advice) that answers patients in minutes, 24/7, could help close that patient-experience gap.", "m": ["care", "lead"], "src": "https://www.zavis.ai/ar/sa/directory/khobar/dental/dental-house-clinics"}];
+/*DATA_END*/
+
+const MOD={care:"Care",mkt:"Content",lead:"Leads",gov:"Governance"};
+const TN={A:"Tier A · Hot",B:"Tier B · Warm",C:"Tier C · Enterprise",X:"Do not contact"};
+const TORD={A:0,B:1,C:2,X:3};
+const st={tier:new Set(),seg:new Set(),mod:new Set(),reach:new Set(),q:"",ind:"",reg:"",sort:"tier"};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// KPIs
+(function(){
+  const n=L.length, c=t=>L.filter(x=>x.t===t).length, reach=L.filter(x=>x.ph||x.wa||x.em).length;
+  $("#kpis").innerHTML=`
+  <div class="kpi"><b>${n}</b><span>businesses profiled</span></div>
+  <div class="kpi"><b>${Object.keys(IND).length}</b><span>industries covered</span></div>
+  <div class="kpi a"><b>${c("A")}</b><span>Tier A, approach now</span></div>
+  <div class="kpi b"><b>${c("B")}</b><span>Tier B, nurture</span></div>
+  <div class="kpi c"><b>${c("C")}</b><span>Tier C, enterprise logos</span></div>
+  <div class="kpi"><b>${reach}</b><span>with a public phone, WhatsApp or email</span></div>`;
+})();
+
+// matrix
+function drawMatrix(){
+  const keys=Object.keys(IND).sort((a,b)=>IND[b].s-IND[a].s);
+  $("#matrix").innerHTML=keys.map(k=>{const d=IND[k];const cnt=L.filter(x=>x.i===k).length;const hot=L.filter(x=>x.i===k&&x.t==="A").length;
+    return `<div class="ind ${st.ind===k?"on":""}" data-k="${k}"><div class="e">${d.e}</div><div class="sc">${d.s.toFixed(1)}<small>/10</small></div>
+    <h4>${esc(d.n)}</h4><span class="cls">${esc(d.cls)}</span><div class="bar"><i style="width:${d.s*10}%"></i></div>
+    <div class="ft"><span>${cnt} leads · ${hot} hot</span><span>${d.runs}</span></div></div>`}).join("");
+  document.querySelectorAll(".ind").forEach(el=>el.onclick=()=>{st.ind=st.ind===el.dataset.k?"":el.dataset.k;$("#fInd").value=st.ind;drawMatrix();render();$("#leadsTop").scrollIntoView({behavior:"smooth"})});
+}
+
+// selects
+(function(){
+  Object.keys(IND).sort((a,b)=>IND[a].n.localeCompare(IND[b].n)).forEach(k=>$("#fInd").insertAdjacentHTML("beforeend",`<option value="${k}">${esc(IND[k].n)}</option>`));
+  [...new Set(L.map(x=>x.reg))].sort().forEach(r=>$("#fReg").insertAdjacentHTML("beforeend",`<option>${esc(r)}</option>`));
+})();
+
+function filtered(){
+  const q=st.q.toLowerCase();
+  let r=L.filter(x=>{
+    if(st.ind&&x.i!==st.ind)return false;
+    if(st.reg&&x.reg!==st.reg)return false;
+    if(st.tier.size&&!st.tier.has(x.t))return false;
+    if(st.seg.size&&!st.seg.has(x.seg))return false;
+    if(st.mod.size&&!st.mod.has(x.m[0]))return false;
+    if(st.reach.has("phone")&&!(x.ph||x.wa))return false;
+    if(q&&!(`${x.c} ${x.city} ${x.reg} ${x.hook} ${x.sz} ${IND[x.i].n}`.toLowerCase().includes(q)))return false;
+    return true;});
+  if(st.sort==="tier")r.sort((a,b)=>TORD[a.t]-TORD[b.t]||IND[b.i].s-IND[a.i].s||a.c.localeCompare(b.c));
+  if(st.sort==="score")r.sort((a,b)=>IND[b.i].s-IND[a.i].s||TORD[a.t]-TORD[b.t]);
+  if(st.sort==="name")r.sort((a,b)=>a.c.localeCompare(b.c));
+  return r;
+}
+const row=(k,v)=>`<span>${k}</span><div>${v?esc(v):'<span class="na">not found publicly</span>'}</div>`;
+function render(){
+  const r=filtered();
+  $("#count").textContent=`${r.length} of ${L.length} businesses`;
+  $("#leads").innerHTML=r.length?r.map(x=>{const d=IND[x.i];return `<article class="lc ${x.t}">
+    <div class="top"><div><h3>${esc(x.c)}</h3><div class="sub2">${esc(d.n)} · ${esc(x.city)}</div></div><span class="tier ${x.t}">${TN[x.t]}</span></div>
+    <div class="tags"><span class="t">${esc(x.seg)}</span><span class="t">${esc(x.reg)}</span>${x.m.map((m,i)=>`<span class="m ${m}" style="${i?'opacity:.75':''}">${MOD[m]}${i?'':' (lead)'}</span>`).join("")}</div>
+    <div class="note">${esc(x.sz)}</div>
+    <div class="hook"><b>Opening hook</b>${esc(x.hook)}</div>
+    <div class="ct">${row("Phone",x.ph)}${x.wa?row("WhatsApp",x.wa):""}${x.em?row("Email",x.em):""}${row("Website",x.web)}${x.so?row("Other",x.so):""}</div>
+    <div class="foot"><a href="${esc(x.src)}" target="_blank" rel="noopener">Source ↗</a><span class="note">Verify before outreach</span></div>
+  </article>`}).join(""):`<div class="empty">No businesses match these filters.</div>`;
+}
+
+// events
+$("#q").oninput=e=>{st.q=e.target.value;render()};
+$("#fInd").onchange=e=>{st.ind=e.target.value;drawMatrix();render()};
+$("#fReg").onchange=e=>{st.reg=e.target.value;render()};
+$("#fSort").onchange=e=>{st.sort=e.target.value;render()};
+document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{const s=st[b.dataset.f];s.has(b.dataset.v)?s.delete(b.dataset.v):s.add(b.dataset.v);b.classList.toggle("on");render()});
+$("#reset").onclick=()=>{["tier","seg","mod","reach"].forEach(k=>st[k].clear());st.q=st.ind=st.reg="";st.sort="tier";$("#q").value="";$("#fInd").value="";$("#fReg").value="";$("#fSort").value="tier";document.querySelectorAll(".chip.on").forEach(c=>c.classList.remove("on"));drawMatrix();render()};
+$("#csv").onclick=()=>{
+  const h=["Tier","Company","Industry","Industry score","Segment","City","Region","Lead module","Other modules","Footprint","Opening hook","Phone","WhatsApp","Email","Website","Other channels","Source","Status","Last contact","Next step"];
+  const q=v=>`"${String(v||"").replace(/"/g,'""')}"`;
+  const lines=[h.map(q).join(",")].concat(filtered().map(x=>[x.t,x.c,IND[x.i].n,IND[x.i].s,x.seg,x.city,x.reg,MOD[x.m[0]],x.m.slice(1).map(m=>MOD[m]).join(" | "),x.sz,x.hook,x.ph,x.wa,x.em,x.web,x.so,x.src,x.t==="X"?"Do not contact":"New","",""].map(q).join(",")));
+  const blob=new Blob(["﻿"+lines.join("\r\n")],{type:"text/csv;charset=utf-8"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="Agentor-Leads-filtered.csv";a.click();
+};
+
+// playbooks
+$("#playbooks").innerHTML=Object.keys(IND).sort((a,b)=>IND[b].s-IND[a].s).map(k=>{const d=IND[k];const cnt=L.filter(x=>x.i===k).length;
+  return `<details class="pb"><summary>${esc(d.n)}<span class="sc2">Score ${d.s.toFixed(1)} · ${cnt} leads · ${d.runs}</span></summary>
+  <div class="pbb"><div><h5>Pains from the reports</h5><ul>${d.pains.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>
+  <h5>Modules, in pitch order</h5><div class="tags">${d.mods.map(m=>`<span class="m ${m}">${MOD[m]}</span>`).join("")}</div>
+  <h5 style="margin-top:14px">Entry offer</h5><div class="offer">${esc(d.offer)}</div></div>
+  <div><h5>First message (English)</h5><div class="msg">${esc(d.en)}</div><h5>First message (Arabic)</h5><div class="msg ar">${esc(d.ar)}</div></div></div></details>`}).join("");
+
+// sources
+$("#srcs").innerHTML=[...new Set(L.map(x=>x.src))].map(u=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,"").slice(0,95))}</a></li>`).join("");
+
+drawMatrix();render();
+
+(function(){const h=document.getElementById("hijri");if(!h)return;const d=new Date(h.dataset.d+"T12:00:00+03:00");
+try{h.textContent=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}).format(d)}catch(e){h.textContent=h.dataset.d}})();
+</script>
+</body>
+</html>
