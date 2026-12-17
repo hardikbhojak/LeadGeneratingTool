@@ -1,0 +1,18 @@
+# LeadGeneratingTool
+
+Agentor AutoPilot lead generation for Saudi/GCC businesses that fit [Agentor](https://agentor.sa).
+
+> **Password protected.** Every HTML page here is encrypted with [StatiCrypt](https://github.com/robinmoisson/staticrypt). The plain Lead Books, CSVs and records.json are kept in the Claude project files, not in this repo.
+
+## Layout
+
+- `styles/` : Lead Book HTML styles and the restyle scripts. `style_3_ksa.html` is the default. See `styles/README.md`.
+- `autopilot-YYYY-MM-DD/` : one folder per AutoPilot run, with its encrypted Lead Book HTML. Each Lead Book has an Export CSV button once unlocked.
+- Live site: https://hardikbhojak.github.io/LeadGeneratingTool/
+
+## Restyle a Lead Book
+
+```
+python3 -I styles/restyle_to_professional.py in.html out.html [YYYY-MM-DD]          # KSA style (default)
+python3 -I styles/restyle_to_professional.py in.html out.html [YYYY-MM-DD] --plain  # neutral professional
+```
