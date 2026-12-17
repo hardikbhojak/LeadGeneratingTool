@@ -8,7 +8,8 @@ Agentor AutoPilot lead generation for Saudi/GCC businesses that fit [Agentor](ht
 
 - `styles/` : Lead Book HTML styles and the restyle scripts. `style_3_ksa.html` is the default. See `styles/README.md`.
 - `autopilot-YYYY-MM-DD/` : one folder per AutoPilot run, with its encrypted Lead Book HTML. Each Lead Book has an Export CSV button once unlocked.
-- Live site: https://hardikbhojak.github.io/LeadGeneratingTool/
+- `.github/ISSUE_TEMPLATE/request-leads.yml` : the "Request leads" form linked from the site.
+- Live site: https://hardikbhojak.github.io/LeadGeneratingTool/ (home page is the combined All leads book)
 
 ## Restyle a Lead Book
 

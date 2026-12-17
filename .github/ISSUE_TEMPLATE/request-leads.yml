@@ -1,0 +1,40 @@
+name: Request leads
+description: Ask AutoPilot for a new batch of Saudi/GCC leads. Checked once a day.
+title: "Lead request: "
+labels: ["lead-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is public, so don't put contact details or anything private here.
+        AutoPilot picks up open requests once a day (around 9 AM IST), adds the new leads to the Lead Book and closes this request.
+  - type: dropdown
+    id: count
+    attributes:
+      label: How many leads?
+      options: ["5", "10", "15", "20"]
+      default: 1
+    validations:
+      required: true
+  - type: input
+    id: industry
+    attributes:
+      label: Industry
+      description: For example "Umrah operators", "dental clinics", or "any".
+      placeholder: any
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: City or region
+      placeholder: Riyadh, Jeddah, Eastern Province, any
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Company size, things to avoid, a deadline.
+    validations:
+      required: false
