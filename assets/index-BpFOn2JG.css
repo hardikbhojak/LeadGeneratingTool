@@ -498,27 +498,27 @@ html:has(.wd[open]){overflow:hidden}
 .wd .go svg{width:16px;height:16px}
 .wd :is(button,a,textarea):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media(max-width:640px){.wd textarea{font-size:16px;line-height:1.5;height:min(400px,calc(100dvh - 285px))}.wdb{padding:14px 16px;gap:10px}.wd .row>*{flex:auto;justify-content:center;padding:10px 12px}}
-/* page sections: dots beside the page on a wide screen, a small menu elsewhere */
+/* page sections: diamonds with a gold eight-pointed star on the current one. A strip beside the page on a wide screen, a small menu elsewhere */
 .dots{display:none}
+:root{--star:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%);--star-gold:linear-gradient(160deg,#e6c878,#b98a2f)}
 .dots,.smenu{position:fixed;z-index:78}
 .dots button,.slist button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center}
-.dots i{width:9px;height:9px;border-radius:50%;box-sizing:border-box;border:1.5px solid var(--accent);opacity:.65;transition:transform .2s,opacity .2s,background .2s}
-.dots button:hover i{opacity:1;transform:scale(1.2)}
-.dots [aria-current] i{background:var(--accent);opacity:1;transform:scale(1.35)}
+:is(.dots,.slist) i{width:7px;height:7px;border-radius:1px;transform:rotate(45deg);background:var(--accent);opacity:.45;transition:transform .2s,opacity .2s}
+.dots button:hover i{opacity:1;transform:rotate(45deg) scale(1.3)}
+:is(.dots,.slist) [aria-current] i{width:19px;height:19px;margin:0;border-radius:0;transform:none;opacity:1;clip-path:var(--star);background:var(--star-gold)}
 .dots span{position:absolute;right:100%;white-space:nowrap;padding:4px 10px;border-radius:8px;background:var(--base);border:1px solid var(--line2);color:var(--ink);font-size:12.5px;box-shadow:0 4px 14px var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s}
 .dots button:hover span,.dots button:focus-visible span{opacity:1;visibility:visible}
 .smenu{left:14px;bottom:18px}
-.sbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 13px;font:inherit;font-size:13.5px;font-weight:600;color:var(--ink);background:var(--base);border:1px solid var(--line2);border-radius:999px;box-shadow:0 4px 14px var(--shadow);cursor:pointer}
-.sbtn svg{width:17px;height:17px;color:var(--accent)}
+.sbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 13px;font:inherit;font-size:13.5px;font-weight:600;color:var(--ink);background:var(--panel);border:1px solid var(--glass-b);border-radius:999px;box-shadow:0 4px 14px var(--shadow);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);cursor:pointer}
+.sbtn i{width:19px;height:19px;clip-path:var(--star);background:var(--star-gold)}
 .slist{position:absolute;left:0;bottom:calc(100% + 8px);min-width:190px;max-height:calc(100dvh - 90px);overflow-y:auto;padding:6px;background:var(--base);border:1px solid var(--line2);border-radius:14px;box-shadow:0 10px 30px var(--shadow)}
 .slist button{width:100%;min-height:44px;gap:10px;padding:0 12px;border-radius:9px;font-size:14.5px;color:var(--ink)}
-.slist i{width:7px;height:7px;border-radius:50%;background:var(--line2)}
+.slist i{margin:0 6px}
 .slist [aria-current]{background:var(--accent-soft);color:var(--accent);font-weight:600}
-.slist [aria-current] i{background:var(--accent)}
 :is(.dots,.slist) button:focus-visible,.sbtn:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-radius:9px}
 @media(min-width:1240px) and (min-height:500px){
   .smenu{display:none}
-  .dots{display:block;right:12px;top:50%;transform:translateY(-50%)}
+  .dots{display:block;right:12px;top:50%;transform:translateY(-50%);padding:8px 3px;border-radius:999px;background:var(--panel);border:1px solid var(--glass-b);box-shadow:0 6px 22px var(--shadow);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
   .dots button{position:relative;width:32px;height:28px;justify-content:center}
 }
 @media print{.dots,.smenu{display:none}}
