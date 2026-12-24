@@ -449,6 +449,12 @@ html[data-mode=dark] .gate .err{color:#ffb4ab}
 .runbar a[aria-current=page]{border-color:var(--accent)!important;background:var(--accent-soft)!important}
 .runbar .push{margin-left:auto}
 .runbar a.req{margin-left:8px}
+/* sits just above the theme button */
+.totop{position:fixed;right:18px;bottom:78px;z-index:79;width:48px;height:48px;padding:0;border-radius:50%;border:1px solid var(--glass-b);background:var(--accent);color:var(--base);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 14px var(--shadow);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.totop.on{opacity:1;visibility:visible;transform:none}
+.totop svg{width:20px;height:20px}
+.totop:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media print{.totop{display:none}}
 .dl button[aria-disabled=true]{cursor:default}
 @media(max-width:640px){.runbar .push{margin-left:0}}
 .dr .nav2 button{white-space:nowrap}
