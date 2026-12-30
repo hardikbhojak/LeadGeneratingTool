@@ -652,3 +652,7 @@ html[data-mode=dark] .cw b.late{color:#ffb4ab}
   .people select,.people .cp{min-height:40px}
 }
 @media(max-width:640px){.topnav a{padding:9px 10px}.topnav .who+.cp{margin-left:4px}}
+.tlog li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 16px;padding:11px 20px;font-size:14px;color:var(--ink2)}
+.tlog time{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tlog b{font-weight:600;color:var(--ink)}.tlog span{overflow-wrap:anywhere}
+@media(max-width:640px){.tlog li{grid-template-columns:minmax(0,1fr);padding:11px 16px}}
