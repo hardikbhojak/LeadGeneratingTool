@@ -656,3 +656,11 @@ html[data-mode=dark] .cw b.late{color:#ffb4ab}
 .tlog time{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
 .tlog b{font-weight:600;color:var(--ink)}.tlog span{overflow-wrap:anywhere}
 @media(max-width:640px){.tlog li{grid-template-columns:minmax(0,1fr);padding:11px 16px}}
+.tf{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px}
+.tf select{font:inherit;font-size:13.5px;padding:7px 10px;border:1px solid var(--line2);border-radius:8px;background:var(--base);color:var(--ink)}
+.tf .btn{margin-left:auto}
+.today .hint{margin-top:10px;max-width:80ch}
+.addp :is(input,select){font-weight:400;font-size:14.5px}
+/* wide screens: the controls line up in columns */
+@media(min-width:1000px){.people fieldset{display:grid;grid-template-columns:136px 172px 164px 118px}.people .cp{justify-self:start}.people .acc{grid-column:4}}
+@media(max-width:640px){.tf select{flex:1 1 140px;min-height:42px;font-size:16px}.tf .btn{margin-left:0;flex:1 1 100%;min-height:42px}.addp :is(input,select){font-size:16px}}
